@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wiki KniteVerse · Trainer guide</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1080px;padding:4vw;color:#f7f6ff;background:radial-gradient(ellipse at 80% 0,#30266b,transparent 45%),#0c0c21;font:17px/1.6 system-ui}header{padding:2rem 0}h1{font-size:clamp(2rem,7vw,5rem);letter-spacing:-.055em;line-height:1;margin:18px 0}strong,h1 span{color:#eba9ff}a,small,code{color:#7aebff}small{font-weight:bold;letter-spacing:.14em}p{color:#cecee9;margin:.7em 0}nav{display:flex;gap:12px;flex-wrap:wrap}nav a,input{border-radius:10px;background:#282450;color:white;padding:10px 16px;text-decoration:none;border:1px solid #625da0}nav a:first-child{background:#96ecff;color:#0c1031;font-weight:700}a:hover{text-decoration:underline}input{width:100%;margin:1rem 0;font:inherit;background:#14142f}input::placeholder{color:#bab6d8}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr));gap:16px}article{padding:22px;border:1px solid #39376b;background:#181837;border-radius:16px}article:target{border-color:#95f0ff}h2{font-size:1.28rem;margin:0}h2 a{color:inherit;text-decoration:none}h2 a:hover{color:#ecadff}code{font-size:.96em;background:#0d1029;padding:2px 5px;border-radius:4px}footer{margin:2em 0} 
+article.large{grid-column:1/-1}h3{margin:1.35rem 0 .45rem;font-size:1.08rem;color:#eba9ff}ol{padding-left:1.4rem;color:#cecee9}li+li{margin-top:.45rem}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.95rem}caption{text-align:left;font-weight:bold;color:#eba9ff;padding-bottom:.55em}th,td{text-align:left;padding:.45em .65em;border-bottom:1px solid #39376b}thead th{color:#7aebff;background:#22204a}tbody th{font-weight:500}td:last-child{white-space:nowrap}article[hidden]{display:none}
+
+article{min-width:0;overflow-wrap:anywhere}html{scroll-padding-top:12px}summary{cursor:pointer;font-weight:bold;color:#96ecff;padding:.8em 0}details{border-top:1px solid #47446e}details:target summary{color:#ffcb79}td:last-child{text-align:right}details td:last-child{font-weight:bold;color:#ffe09f}details th:first-child{width:32%}.pools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(255px,100%),1fr));gap:20px}.pools th,.pools td{padding:.44em .3em}.pools td{text-align:right}.pools h3{margin-top:0}.pools section{background:#12122d;border-radius:12px;padding:12px}.lang{float:right}nav a{padding:7px 12px}#collection td:last-child{white-space:normal;text-align:left}tr:hover{background:#272552}article:has(details){align-self:start}a:focus-visible,summary:focus-visible{outline:2px solid #ffe09f} @media(max-width:600px){article{padding:12px}th,td{font-size:.84rem;padding:.45em .28em}nav{gap:6px}body{font-size:16px}nav a{font-size:14px}.lang{float:none;display:block}#territoires td:last-child{white-space:normal}}
+</style>
+<header><a class="lang" href="./">Français</a><small>KNITEVERSE　✦　1.9.14</small><h1><span>Trainer</span> guide</h1><p>COBBLEVERSE · Minecraft Java 1.21.1 · Fabric</p><nav><a href="#connexion">Setup</a><a href="https://github.com/Shadapin/KniteVerseClientMod/releases/latest/download/kniteverse-client.jar">Get the mod</a><a href="#caisses">Key odds</a><a href="#missions">Rewards</a><a href="#catalogue">275 missions</a><a href="#difficile">118 hard missions</a><a href="#collection">Plush album</a><a href="#atelier">Workshop</a><a href="#shiny">Shiny odds</a><a href="#voyages">Travel</a><a href="#territoires">Claims</a><a href="#excavation">Excavation</a><a href="#dex">Pokédex</a><a href="https://discord.gg/QCnFvNm">Discord</a></nav></header><input hidden id="q" type="search" aria-label="Recherche / Search" placeholder="Search missions, commands, rewards…"><main><article id="connexion" class="large"><h2>Join KniteVerse</h2><p>Install <a href="https://modrinth.com/modpack/cobbleverse">Cobbleverse</a> for Minecraft Java 1.21.1 with Cobblemon 1.8.4. Close Minecraft, <a href="https://github.com/Shadapin/KniteVerseClientMod/releases/latest/download/kniteverse-client.jar">download KniteVerse Client</a> and place a single copy of <code>kniteverse-client.jar</code> in your profile’s <code>mods</code> folder. Leave it zipped as a JAR.</p><p>Launch your profile and join <code>kniteverse.craft.gg</code>. Textures are built in. Restart Minecraft when the updater prompts you.</p></article>
+<article id="menu"><h2>Getting around</h2><p>Press <code>G</code> (rebindable) or use <code>/menu</code>. Find travel, claims, the plush album and titles on page 1. Use the arrow for profile, Pokédex, rank, HUD, settings and wiki on page 2.</p><p>Use <code>/wiki</code> for this guide or <code>/wiki squirtle</code> for encounter conditions and evolution.</p></article>
+<article id="caisses" class="large"><h2>Crate keys in exploration loot</h2><p>Each key rolls independently when eligible loot generates, including in chests and barrels. Reopening the same loot does not reroll it. Percentages are rounded.</p><table><thead><tr><th scope="col">Key</th><th scope="col">Exact odds</th><th scope="col">Chance</th></tr></thead><tbody><tr><th scope="row">Plush key</th><td>1 / 512</td><td>0.1953%</td></tr>
+<tr><th scope="row">Shiny key</th><td>1 / 832</td><td>0.1202%</td></tr>
+<tr><th scope="row">Legendary key</th><td>1 / 1,088</td><td>0.0919%</td></tr>
+<tr><th scope="row">Ultra Shiny key</th><td>1 / 1,472</td><td>0.0679%</td></tr>
+<tr><th scope="row">Legendary Shiny key</th><td>1 / 2,048</td><td>0.0488%</td></tr></tbody></table><p>At spawn, each of the first four crates has a <strong>3%</strong> chance to replace its prize with the next key. Plush → Shiny → Legendary → Ultra Shiny → Legendary Shiny. The final crate always awards its prize.</p></article>
+<article id="missions" class="large"><h2>Patron · Mission rewards</h2><p>Find the patron at <code>7 72 -7</code> near <code>/spawn</code>. Pick one of 4 beginner, 3 intermediate and 2 hard offers. Track it on your HUD or with <code>/missions</code>. Return to claim your reward and pick another. There is no daily limit.</p><p>Each completion pays the listed CD and <strong>one random prize</strong>. Guaranteed keys are extra, with separate counters for each difficulty.</p><div class="pools"><section><h3>Beginner</h3><p><b>250 CD</b> + one prize</p><table><thead><tr><th scope="col">Prize</th><th scope="col">Qty</th><th scope="col">Chance</th></tr></thead><tbody><tr><th scope="row">EV vitamin</th><td>2</td><td>18%</td></tr>
+<tr><th scope="row">Great Ball</th><td>10</td><td>16%</td></tr>
+<tr><th scope="row">Cherish Ball</th><td>5</td><td>13.2%</td></tr>
+<tr><th scope="row">Plush key</th><td>1</td><td>13%</td></tr>
+<tr><th scope="row">Rare Candy</th><td>2</td><td>13%</td></tr>
+<tr><th scope="row">Ultra Ball</th><td>6</td><td>10%</td></tr>
+<tr><th scope="row">Super Potion</th><td>4</td><td>8%</td></tr>
+<tr><th scope="row">Quick Ball</th><td>5</td><td>7%</td></tr>
+<tr><th scope="row">Shiny key</th><td>1</td><td>1.8%</td></tr></tbody></table><p>Extra Plush key every 6 completions at this difficulty.</p></section><section><h3>Intermediate</h3><p><b>900 CD</b> + one prize</p><table><thead><tr><th scope="col">Prize</th><th scope="col">Qty</th><th scope="col">Chance</th></tr></thead><tbody><tr><th scope="row">Plush key</th><td>2</td><td>20%</td></tr>
+<tr><th scope="row">EV vitamin</th><td>5</td><td>15%</td></tr>
+<tr><th scope="row">Ultra Ball</th><td>16</td><td>13.5%</td></tr>
+<tr><th scope="row">Rare Candy</th><td>5</td><td>11%</td></tr>
+<tr><th scope="row">Shiny key</th><td>1</td><td>10.5%</td></tr>
+<tr><th scope="row">Cherish Ball</th><td>12</td><td>10.1%</td></tr>
+<tr><th scope="row">Exp. Share</th><td>1</td><td>9%</td></tr>
+<tr><th scope="row">Revive</th><td>4</td><td>5%</td></tr>
+<tr><th scope="row">Dusk Ball</th><td>12</td><td>5%</td></tr>
+<tr><th scope="row">Legendary key</th><td>1</td><td>0.9%</td></tr></tbody></table><p>Extra Shiny key every 5 completions at this difficulty.</p></section><section><h3>Hard</h3><p><b>2,400 CD</b> + one prize</p><table><thead><tr><th scope="col">Prize</th><th scope="col">Qty</th><th scope="col">Chance</th></tr></thead><tbody><tr><th scope="row">Shiny key</th><td>1</td><td>28.5%</td></tr>
+<tr><th scope="row">Cherish Ball</th><td>24</td><td>14.7%</td></tr>
+<tr><th scope="row">Rare Candy</th><td>10</td><td>14.5%</td></tr>
+<tr><th scope="row">Exp. Share</th><td>1</td><td>10.5%</td></tr>
+<tr><th scope="row">EV vitamin</th><td>10</td><td>10%</td></tr>
+<tr><th scope="row">Max Revive</th><td>6</td><td>7%</td></tr>
+<tr><th scope="row">Ability Capsule</th><td>1</td><td>6%</td></tr>
+<tr><th scope="row">Legendary key</th><td>1</td><td>3%</td></tr>
+<tr><th scope="row">Master Ball</th><td>1</td><td>3%</td></tr>
+<tr><th scope="row">Bottle Cap (IV)</th><td>1</td><td>1%</td></tr>
+<tr><th scope="row">Ultra Shiny key</th><td>1</td><td>0.9%</td></tr>
+<tr><th scope="row">Legendary Shiny key</th><td>1</td><td>0.9%</td></tr></tbody></table><p>Extra Shiny key every 4 completions at this difficulty.</p></section></div><p>An EV prize contains a stack of one equally likely vitamin from HP Up, Protein, Iron, Calcium, Zinc and Carbos. The Ability Capsule and IV Bottle Cap are separate prizes.</p></article>
+<article id="catalogue" class="large"><h2>All 275 missions</h2><p>Expand a difficulty or search above. Targets count the specified unit, such as distinct biomes or catches. For three-type routes the target is total catches. Deliveries consume the items.</p><details id="difficile"><summary>Hard · <span>118</span></summary><table><thead><tr><th scope="col">Mission</th><th scope="col">Objective</th><th scope="col">Target</th></tr></thead><tbody><tr><th scope="row">Myth hunter</th><td>Catch a legendary or mythical Pokémon</td><td>1</td></tr>
+<tr><th scope="row">Star hunter</th><td>Catch Shiny or Ultra Shiny Pokémon</td><td>3</td></tr>
+<tr><th scope="row">Observatory</th><td>Catch different species at Y ≥ 100</td><td>10</td></tr>
+<tr><th scope="row">Bedrock patrol</th><td>Defeat different species below Y 40</td><td>12</td></tr>
+<tr><th scope="row">Dusk patrol</th><td>Catch at night in different biomes</td><td>8</td></tr>
+<tr><th scope="row">Heavyweights</th><td>Defeat different species at level 40+</td><td>14</td></tr>
+<tr><th scope="row">Midnight doubles</th><td>Defeat different dual types at night</td><td>10</td></tr>
+<tr><th scope="row">Nursery</th><td>Catch different species at level 10 or below</td><td>12</td></tr>
+<tr><th scope="row">Grand safari</th><td>Defeat alphas in different biomes</td><td>4</td></tr>
+<tr><th scope="row">Many paths</th><td>Evolve into different primary types</td><td>7</td></tr>
+<tr><th scope="row">Normal reserve</th><td>Catch Normal in different biomes</td><td>5</td></tr>
+<tr><th scope="row">Fire reserve</th><td>Catch Fire in different biomes</td><td>5</td></tr>
+<tr><th scope="row">Water reserve</th><td>Catch Water in different biomes</td><td>5</td></tr>
+<tr><th scope="row">Grass reserve</th><td>Catch Grass in different biomes</td><td>5</td></tr>
+<tr><th scope="row">Electric reserve</th><td>Catch Electric in different biomes</td><td>5</td></tr>
+<tr><th scope="row">Bug reserve</th><td>Catch Bug in different biomes</td><td>5</td></tr>
+<tr><th scope="row">Flying reserve</th><td>Catch Flying in different biomes</td><td>5</td></tr>
+<tr><th scope="row">Rock reserve</th><td>Catch Rock in different biomes</td><td>5</td></tr>
+<tr><th scope="row">Ground reserve</th><td>Catch Ground in different biomes</td><td>5</td></tr>
+<tr><th scope="row">Poison reserve</th><td>Catch Poison in different biomes</td><td>5</td></tr>
+<tr><th scope="row">Fighting reserve</th><td>Catch Fighting in different biomes</td><td>5</td></tr>
+<tr><th scope="row">Ice reserve</th><td>Catch Ice in different biomes</td><td>5</td></tr>
+<tr><th scope="row">Psychic reserve</th><td>Catch Psychic in different biomes</td><td>5</td></tr>
+<tr><th scope="row">Dark reserve</th><td>Catch Dark in different biomes</td><td>5</td></tr>
+<tr><th scope="row">Ghost reserve</th><td>Catch Ghost in different biomes</td><td>5</td></tr>
+<tr><th scope="row">Steel reserve</th><td>Catch Steel in different biomes</td><td>5</td></tr>
+<tr><th scope="row">Fairy reserve</th><td>Catch Fairy in different biomes</td><td>5</td></tr>
+<tr><th scope="row">Dragon reserve</th><td>Catch Dragon in different biomes</td><td>5</td></tr>
+<tr><th scope="row">First partners</th><td>Catch in order, repeat: Fire → Water → Grass (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Iron age</th><td>Catch in order, repeat: Rock → Ground → Steel (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Canopy trail</th><td>Catch in order, repeat: Bug → Flying → Normal (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Nightmares</th><td>Catch in order, repeat: Psychic → Dark → Ghost (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Toxic garden</th><td>Catch in order, repeat: Poison → Grass → Bug (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Storm warning</th><td>Catch in order, repeat: Water → Electric → Flying (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Body and mind</th><td>Catch in order, repeat: Fighting → Psychic → Normal (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Wellspring</th><td>Catch in order, repeat: Rock → Water → Grass (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Back to earth</th><td>Catch in order, repeat: Normal → Flying → Ground (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Fairy glade</th><td>Catch in order, repeat: Grass → Fairy → Water (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Ice floe</th><td>Catch in order, repeat: Water → Ice → Rock (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Masquerade</th><td>Catch in order, repeat: Ghost → Fairy → Dark (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Night shift</th><td>Catch at night</td><td>21</td></tr>
+<tr><th scope="row">Sun patrol</th><td>Defeat wild Pokémon by day</td><td>21</td></tr>
+<tr><th scope="row">Below ground</th><td>Catch below Y 50</td><td>21</td></tr>
+<tr><th scope="row">Highland trek</th><td>Catch at Y 90 or higher</td><td>21</td></tr>
+<tr><th scope="row">Double act</th><td>Catch dual types</td><td>21</td></tr>
+<tr><th scope="row">Pure form</th><td>Beat wild single types</td><td>21</td></tr>
+<tr><th scope="row">Fresh recruits</th><td>Catch at level 15 or below</td><td>21</td></tr>
+<tr><th scope="row">Partners</th><td>Different species, two captures per species</td><td>14</td></tr>
+<tr><th scope="row">Family tree</th><td>Evolve into distinct species</td><td>10</td></tr>
+<tr><th scope="row">Double agent</th><td>Different species, catch then defeat each one</td><td>14</td></tr>
+<tr><th scope="row">Type tournament</th><td>Beat different primary types</td><td>14</td></tr>
+<tr><th scope="row">Battle safari</th><td>Win in different biomes</td><td>14</td></tr>
+<tr><th scope="row">Level ladder</th><td>Catch at different levels</td><td>21</td></tr>
+<tr><th scope="row">Pick your match</th><td>Beat foes of different levels</td><td>21</td></tr>
+<tr><th scope="row">Duo atlas</th><td>Catch unique type pairs</td><td>21</td></tr>
+<tr><th scope="row">Pure collection</th><td>Catch distinct single-type species</td><td>21</td></tr>
+<tr><th scope="row">Moon census</th><td>Beat different species at night</td><td>21</td></tr>
+<tr><th scope="row">Sunlit album</th><td>Catch different species by day</td><td>21</td></tr>
+<tr><th scope="row">Normal affinity</th><td>Catch Normal Pokémon</td><td>20</td></tr>
+<tr><th scope="row">Normal challenge</th><td>Defeat wild Normal Pokémon</td><td>32</td></tr>
+<tr><th scope="row">Fire affinity</th><td>Catch Fire Pokémon</td><td>20</td></tr>
+<tr><th scope="row">Fire challenge</th><td>Defeat wild Fire Pokémon</td><td>32</td></tr>
+<tr><th scope="row">Water affinity</th><td>Catch Water Pokémon</td><td>20</td></tr>
+<tr><th scope="row">Water challenge</th><td>Defeat wild Water Pokémon</td><td>32</td></tr>
+<tr><th scope="row">Grass affinity</th><td>Catch Grass Pokémon</td><td>20</td></tr>
+<tr><th scope="row">Grass challenge</th><td>Defeat wild Grass Pokémon</td><td>32</td></tr>
+<tr><th scope="row">Electric affinity</th><td>Catch Electric Pokémon</td><td>20</td></tr>
+<tr><th scope="row">Electric challenge</th><td>Defeat wild Electric Pokémon</td><td>32</td></tr>
+<tr><th scope="row">Bug affinity</th><td>Catch Bug Pokémon</td><td>20</td></tr>
+<tr><th scope="row">Bug challenge</th><td>Defeat wild Bug Pokémon</td><td>32</td></tr>
+<tr><th scope="row">Flying affinity</th><td>Catch Flying Pokémon</td><td>20</td></tr>
+<tr><th scope="row">Flying challenge</th><td>Defeat wild Flying Pokémon</td><td>32</td></tr>
+<tr><th scope="row">Rock affinity</th><td>Catch Rock Pokémon</td><td>20</td></tr>
+<tr><th scope="row">Rock challenge</th><td>Defeat wild Rock Pokémon</td><td>32</td></tr>
+<tr><th scope="row">Ground affinity</th><td>Catch Ground Pokémon</td><td>20</td></tr>
+<tr><th scope="row">Ground challenge</th><td>Defeat wild Ground Pokémon</td><td>32</td></tr>
+<tr><th scope="row">Poison affinity</th><td>Catch Poison Pokémon</td><td>20</td></tr>
+<tr><th scope="row">Poison challenge</th><td>Defeat wild Poison Pokémon</td><td>32</td></tr>
+<tr><th scope="row">Fighting affinity</th><td>Catch Fighting Pokémon</td><td>12</td></tr>
+<tr><th scope="row">Fighting challenge</th><td>Defeat wild Fighting Pokémon</td><td>24</td></tr>
+<tr><th scope="row">Ice affinity</th><td>Catch Ice Pokémon</td><td>12</td></tr>
+<tr><th scope="row">Ice challenge</th><td>Defeat wild Ice Pokémon</td><td>24</td></tr>
+<tr><th scope="row">Psychic affinity</th><td>Catch Psychic Pokémon</td><td>12</td></tr>
+<tr><th scope="row">Psychic challenge</th><td>Defeat wild Psychic Pokémon</td><td>24</td></tr>
+<tr><th scope="row">Dark affinity</th><td>Catch Dark Pokémon</td><td>12</td></tr>
+<tr><th scope="row">Dark challenge</th><td>Defeat wild Dark Pokémon</td><td>24</td></tr>
+<tr><th scope="row">Ghost affinity</th><td>Catch Ghost Pokémon</td><td>12</td></tr>
+<tr><th scope="row">Ghost challenge</th><td>Defeat wild Ghost Pokémon</td><td>24</td></tr>
+<tr><th scope="row">Steel affinity</th><td>Catch Steel Pokémon</td><td>12</td></tr>
+<tr><th scope="row">Steel challenge</th><td>Defeat wild Steel Pokémon</td><td>24</td></tr>
+<tr><th scope="row">Fairy affinity</th><td>Catch Fairy Pokémon</td><td>12</td></tr>
+<tr><th scope="row">Fairy challenge</th><td>Defeat wild Fairy Pokémon</td><td>24</td></tr>
+<tr><th scope="row">Dragon affinity</th><td>Catch Dragon Pokémon</td><td>12</td></tr>
+<tr><th scope="row">Dragon challenge</th><td>Defeat wild Dragon Pokémon</td><td>24</td></tr>
+<tr><th scope="row">Living album</th><td>Catch different species</td><td>32</td></tr>
+<tr><th scope="row">All fronts</th><td>Defeat different wild species</td><td>48</td></tr>
+<tr><th scope="row">Metamorphosis</th><td>Evolve different Pokémon</td><td>12</td></tr>
+<tr><th scope="row">Cartographer</th><td>Visit different biomes</td><td>22</td></tr>
+<tr><th scope="row">Field samples</th><td>Catch in different biomes</td><td>17</td></tr>
+<tr><th scope="row">Spectrum</th><td>Catch distinct primary types</td><td>16</td></tr>
+<tr><th scope="row">Heavyweights</th><td>Defeat wild Pokémon Lv. 40 or higher</td><td>32</td></tr>
+<tr><th scope="row">Wanted</th><td>Defeat wild alphas</td><td>6</td></tr>
+<tr><th scope="row">Order • Wheat</th><td>Deliver to the patron: Wheat</td><td>768</td></tr>
+<tr><th scope="row">Order • Carrots</th><td>Deliver to the patron: Carrots</td><td>1,024</td></tr>
+<tr><th scope="row">Order • Potatoes</th><td>Deliver to the patron: Potatoes</td><td>1,024</td></tr>
+<tr><th scope="row">Order • Honey bottles</th><td>Deliver to the patron: Honey bottles</td><td>80</td></tr>
+<tr><th scope="row">Order • Pumpkins</th><td>Deliver to the patron: Pumpkins</td><td>384</td></tr>
+<tr><th scope="row">Order • Bread</th><td>Deliver to the patron: Bread</td><td>320</td></tr>
+<tr><th scope="row">Order • Cooked salmon</th><td>Deliver to the patron: Cooked salmon</td><td>128</td></tr>
+<tr><th scope="row">Order • Amethyst shards</th><td>Deliver to the patron: Amethyst shards</td><td>384</td></tr>
+<tr><th scope="row">Order • Iron ingots</th><td>Deliver to the patron: Iron ingots</td><td>192</td></tr>
+<tr><th scope="row">Order • Copper ingots</th><td>Deliver to the patron: Copper ingots</td><td>512</td></tr>
+<tr><th scope="row">Order • Lapis lazuli</th><td>Deliver to the patron: Lapis lazuli</td><td>384</td></tr>
+<tr><th scope="row">Order • Redstone</th><td>Deliver to the patron: Redstone</td><td>768</td></tr>
+<tr><th scope="row">Order • Glass</th><td>Deliver to the patron: Glass</td><td>768</td></tr>
+<tr><th scope="row">Order • Books</th><td>Deliver to the patron: Books</td><td>128</td></tr>
+<tr><th scope="row">Order • Bricks</th><td>Deliver to the patron: Bricks</td><td>384</td></tr>
+<tr><th scope="row">Order • White wool</th><td>Deliver to the patron: White wool</td><td>320</td></tr></tbody></table></details><details id="intermediaire"><summary>Intermediate · <span>90</span></summary><table><thead><tr><th scope="col">Mission</th><th scope="col">Objective</th><th scope="col">Target</th></tr></thead><tbody><tr><th scope="row">First partners</th><td>Catch in order, repeat: Fire → Water → Grass (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Iron age</th><td>Catch in order, repeat: Rock → Ground → Steel (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Canopy trail</th><td>Catch in order, repeat: Bug → Flying → Normal (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Nightmares</th><td>Catch in order, repeat: Psychic → Dark → Ghost (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Toxic garden</th><td>Catch in order, repeat: Poison → Grass → Bug (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Storm warning</th><td>Catch in order, repeat: Water → Electric → Flying (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Body and mind</th><td>Catch in order, repeat: Fighting → Psychic → Normal (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Wellspring</th><td>Catch in order, repeat: Rock → Water → Grass (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Back to earth</th><td>Catch in order, repeat: Normal → Flying → Ground (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Fairy glade</th><td>Catch in order, repeat: Grass → Fairy → Water (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Ice floe</th><td>Catch in order, repeat: Water → Ice → Rock (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Masquerade</th><td>Catch in order, repeat: Ghost → Fairy → Dark (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Night shift</th><td>Catch at night</td><td>12</td></tr>
+<tr><th scope="row">Sun patrol</th><td>Defeat wild Pokémon by day</td><td>12</td></tr>
+<tr><th scope="row">Below ground</th><td>Catch below Y 50</td><td>12</td></tr>
+<tr><th scope="row">Highland trek</th><td>Catch at Y 90 or higher</td><td>12</td></tr>
+<tr><th scope="row">Double act</th><td>Catch dual types</td><td>12</td></tr>
+<tr><th scope="row">Pure form</th><td>Beat wild single types</td><td>12</td></tr>
+<tr><th scope="row">Fresh recruits</th><td>Catch at level 15 or below</td><td>12</td></tr>
+<tr><th scope="row">Partners</th><td>Different species, two captures per species</td><td>8</td></tr>
+<tr><th scope="row">Family tree</th><td>Evolve into distinct species</td><td>6</td></tr>
+<tr><th scope="row">Double agent</th><td>Different species, catch then defeat each one</td><td>8</td></tr>
+<tr><th scope="row">Type tournament</th><td>Beat different primary types</td><td>9</td></tr>
+<tr><th scope="row">Battle safari</th><td>Win in different biomes</td><td>9</td></tr>
+<tr><th scope="row">Level ladder</th><td>Catch at different levels</td><td>12</td></tr>
+<tr><th scope="row">Pick your match</th><td>Beat foes of different levels</td><td>12</td></tr>
+<tr><th scope="row">Duo atlas</th><td>Catch unique type pairs</td><td>12</td></tr>
+<tr><th scope="row">Pure collection</th><td>Catch distinct single-type species</td><td>12</td></tr>
+<tr><th scope="row">Moon census</th><td>Beat different species at night</td><td>12</td></tr>
+<tr><th scope="row">Sunlit album</th><td>Catch different species by day</td><td>12</td></tr>
+<tr><th scope="row">Normal affinity</th><td>Catch Normal Pokémon</td><td>10</td></tr>
+<tr><th scope="row">Normal challenge</th><td>Defeat wild Normal Pokémon</td><td>16</td></tr>
+<tr><th scope="row">Fire affinity</th><td>Catch Fire Pokémon</td><td>10</td></tr>
+<tr><th scope="row">Fire challenge</th><td>Defeat wild Fire Pokémon</td><td>16</td></tr>
+<tr><th scope="row">Water affinity</th><td>Catch Water Pokémon</td><td>10</td></tr>
+<tr><th scope="row">Water challenge</th><td>Defeat wild Water Pokémon</td><td>16</td></tr>
+<tr><th scope="row">Grass affinity</th><td>Catch Grass Pokémon</td><td>10</td></tr>
+<tr><th scope="row">Grass challenge</th><td>Defeat wild Grass Pokémon</td><td>16</td></tr>
+<tr><th scope="row">Electric affinity</th><td>Catch Electric Pokémon</td><td>10</td></tr>
+<tr><th scope="row">Electric challenge</th><td>Defeat wild Electric Pokémon</td><td>16</td></tr>
+<tr><th scope="row">Bug affinity</th><td>Catch Bug Pokémon</td><td>10</td></tr>
+<tr><th scope="row">Bug challenge</th><td>Defeat wild Bug Pokémon</td><td>16</td></tr>
+<tr><th scope="row">Flying affinity</th><td>Catch Flying Pokémon</td><td>10</td></tr>
+<tr><th scope="row">Flying challenge</th><td>Defeat wild Flying Pokémon</td><td>16</td></tr>
+<tr><th scope="row">Rock affinity</th><td>Catch Rock Pokémon</td><td>10</td></tr>
+<tr><th scope="row">Rock challenge</th><td>Defeat wild Rock Pokémon</td><td>16</td></tr>
+<tr><th scope="row">Ground affinity</th><td>Catch Ground Pokémon</td><td>10</td></tr>
+<tr><th scope="row">Ground challenge</th><td>Defeat wild Ground Pokémon</td><td>16</td></tr>
+<tr><th scope="row">Poison affinity</th><td>Catch Poison Pokémon</td><td>10</td></tr>
+<tr><th scope="row">Poison challenge</th><td>Defeat wild Poison Pokémon</td><td>16</td></tr>
+<tr><th scope="row">Fighting affinity</th><td>Catch Fighting Pokémon</td><td>6</td></tr>
+<tr><th scope="row">Fighting challenge</th><td>Defeat wild Fighting Pokémon</td><td>12</td></tr>
+<tr><th scope="row">Ice affinity</th><td>Catch Ice Pokémon</td><td>6</td></tr>
+<tr><th scope="row">Ice challenge</th><td>Defeat wild Ice Pokémon</td><td>12</td></tr>
+<tr><th scope="row">Psychic affinity</th><td>Catch Psychic Pokémon</td><td>6</td></tr>
+<tr><th scope="row">Psychic challenge</th><td>Defeat wild Psychic Pokémon</td><td>12</td></tr>
+<tr><th scope="row">Dark affinity</th><td>Catch Dark Pokémon</td><td>6</td></tr>
+<tr><th scope="row">Dark challenge</th><td>Defeat wild Dark Pokémon</td><td>12</td></tr>
+<tr><th scope="row">Ghost affinity</th><td>Catch Ghost Pokémon</td><td>6</td></tr>
+<tr><th scope="row">Ghost challenge</th><td>Defeat wild Ghost Pokémon</td><td>12</td></tr>
+<tr><th scope="row">Steel affinity</th><td>Catch Steel Pokémon</td><td>6</td></tr>
+<tr><th scope="row">Steel challenge</th><td>Defeat wild Steel Pokémon</td><td>12</td></tr>
+<tr><th scope="row">Fairy affinity</th><td>Catch Fairy Pokémon</td><td>6</td></tr>
+<tr><th scope="row">Fairy challenge</th><td>Defeat wild Fairy Pokémon</td><td>12</td></tr>
+<tr><th scope="row">Dragon affinity</th><td>Catch Dragon Pokémon</td><td>6</td></tr>
+<tr><th scope="row">Dragon challenge</th><td>Defeat wild Dragon Pokémon</td><td>12</td></tr>
+<tr><th scope="row">Living album</th><td>Catch different species</td><td>16</td></tr>
+<tr><th scope="row">All fronts</th><td>Defeat different wild species</td><td>24</td></tr>
+<tr><th scope="row">Metamorphosis</th><td>Evolve different Pokémon</td><td>6</td></tr>
+<tr><th scope="row">Cartographer</th><td>Visit different biomes</td><td>14</td></tr>
+<tr><th scope="row">Field samples</th><td>Catch in different biomes</td><td>10</td></tr>
+<tr><th scope="row">Spectrum</th><td>Catch distinct primary types</td><td>12</td></tr>
+<tr><th scope="row">Heavyweights</th><td>Defeat wild Pokémon Lv. 25 or higher</td><td>16</td></tr>
+<tr><th scope="row">Wanted</th><td>Defeat wild alphas</td><td>3</td></tr>
+<tr><th scope="row">Order • Wheat</th><td>Deliver to the patron: Wheat</td><td>288</td></tr>
+<tr><th scope="row">Order • Carrots</th><td>Deliver to the patron: Carrots</td><td>384</td></tr>
+<tr><th scope="row">Order • Potatoes</th><td>Deliver to the patron: Potatoes</td><td>384</td></tr>
+<tr><th scope="row">Order • Honey bottles</th><td>Deliver to the patron: Honey bottles</td><td>30</td></tr>
+<tr><th scope="row">Order • Pumpkins</th><td>Deliver to the patron: Pumpkins</td><td>144</td></tr>
+<tr><th scope="row">Order • Bread</th><td>Deliver to the patron: Bread</td><td>120</td></tr>
+<tr><th scope="row">Order • Cooked salmon</th><td>Deliver to the patron: Cooked salmon</td><td>48</td></tr>
+<tr><th scope="row">Order • Amethyst shards</th><td>Deliver to the patron: Amethyst shards</td><td>144</td></tr>
+<tr><th scope="row">Order • Iron ingots</th><td>Deliver to the patron: Iron ingots</td><td>72</td></tr>
+<tr><th scope="row">Order • Copper ingots</th><td>Deliver to the patron: Copper ingots</td><td>192</td></tr>
+<tr><th scope="row">Order • Lapis lazuli</th><td>Deliver to the patron: Lapis lazuli</td><td>144</td></tr>
+<tr><th scope="row">Order • Redstone</th><td>Deliver to the patron: Redstone</td><td>288</td></tr>
+<tr><th scope="row">Order • Glass</th><td>Deliver to the patron: Glass</td><td>288</td></tr>
+<tr><th scope="row">Order • Books</th><td>Deliver to the patron: Books</td><td>48</td></tr>
+<tr><th scope="row">Order • Bricks</th><td>Deliver to the patron: Bricks</td><td>144</td></tr>
+<tr><th scope="row">Order • White wool</th><td>Deliver to the patron: White wool</td><td>120</td></tr></tbody></table></details><details id="debutant"><summary>Beginner · <span>67</span></summary><table><thead><tr><th scope="col">Mission</th><th scope="col">Objective</th><th scope="col">Target</th></tr></thead><tbody><tr><th scope="row">First partners</th><td>Catch in order, repeat: Fire → Water → Grass (2 cycles)</td><td>6</td></tr>
+<tr><th scope="row">Canopy trail</th><td>Catch in order, repeat: Bug → Flying → Normal (2 cycles)</td><td>6</td></tr>
+<tr><th scope="row">Toxic garden</th><td>Catch in order, repeat: Poison → Grass → Bug (2 cycles)</td><td>6</td></tr>
+<tr><th scope="row">Storm warning</th><td>Catch in order, repeat: Water → Electric → Flying (2 cycles)</td><td>6</td></tr>
+<tr><th scope="row">Wellspring</th><td>Catch in order, repeat: Rock → Water → Grass (2 cycles)</td><td>6</td></tr>
+<tr><th scope="row">Back to earth</th><td>Catch in order, repeat: Normal → Flying → Ground (2 cycles)</td><td>6</td></tr>
+<tr><th scope="row">Night shift</th><td>Catch at night</td><td>6</td></tr>
+<tr><th scope="row">Sun patrol</th><td>Defeat wild Pokémon by day</td><td>6</td></tr>
+<tr><th scope="row">Below ground</th><td>Catch below Y 50</td><td>6</td></tr>
+<tr><th scope="row">Highland trek</th><td>Catch at Y 90 or higher</td><td>6</td></tr>
+<tr><th scope="row">Double act</th><td>Catch dual types</td><td>6</td></tr>
+<tr><th scope="row">Pure form</th><td>Beat wild single types</td><td>6</td></tr>
+<tr><th scope="row">Fresh recruits</th><td>Catch at level 15 or below</td><td>6</td></tr>
+<tr><th scope="row">Partners</th><td>Different species, two captures per species</td><td>4</td></tr>
+<tr><th scope="row">Family tree</th><td>Evolve into distinct species</td><td>3</td></tr>
+<tr><th scope="row">Double agent</th><td>Different species, catch then defeat each one</td><td>4</td></tr>
+<tr><th scope="row">Type tournament</th><td>Beat different primary types</td><td>5</td></tr>
+<tr><th scope="row">Battle safari</th><td>Win in different biomes</td><td>5</td></tr>
+<tr><th scope="row">Level ladder</th><td>Catch at different levels</td><td>6</td></tr>
+<tr><th scope="row">Pick your match</th><td>Beat foes of different levels</td><td>6</td></tr>
+<tr><th scope="row">Duo atlas</th><td>Catch unique type pairs</td><td>6</td></tr>
+<tr><th scope="row">Pure collection</th><td>Catch distinct single-type species</td><td>6</td></tr>
+<tr><th scope="row">Moon census</th><td>Beat different species at night</td><td>6</td></tr>
+<tr><th scope="row">Sunlit album</th><td>Catch different species by day</td><td>6</td></tr>
+<tr><th scope="row">Normal affinity</th><td>Catch Normal Pokémon</td><td>5</td></tr>
+<tr><th scope="row">Normal challenge</th><td>Defeat wild Normal Pokémon</td><td>8</td></tr>
+<tr><th scope="row">Fire affinity</th><td>Catch Fire Pokémon</td><td>5</td></tr>
+<tr><th scope="row">Fire challenge</th><td>Defeat wild Fire Pokémon</td><td>8</td></tr>
+<tr><th scope="row">Water affinity</th><td>Catch Water Pokémon</td><td>5</td></tr>
+<tr><th scope="row">Water challenge</th><td>Defeat wild Water Pokémon</td><td>8</td></tr>
+<tr><th scope="row">Grass affinity</th><td>Catch Grass Pokémon</td><td>5</td></tr>
+<tr><th scope="row">Grass challenge</th><td>Defeat wild Grass Pokémon</td><td>8</td></tr>
+<tr><th scope="row">Electric affinity</th><td>Catch Electric Pokémon</td><td>5</td></tr>
+<tr><th scope="row">Electric challenge</th><td>Defeat wild Electric Pokémon</td><td>8</td></tr>
+<tr><th scope="row">Bug affinity</th><td>Catch Bug Pokémon</td><td>5</td></tr>
+<tr><th scope="row">Bug challenge</th><td>Defeat wild Bug Pokémon</td><td>8</td></tr>
+<tr><th scope="row">Flying affinity</th><td>Catch Flying Pokémon</td><td>5</td></tr>
+<tr><th scope="row">Flying challenge</th><td>Defeat wild Flying Pokémon</td><td>8</td></tr>
+<tr><th scope="row">Rock affinity</th><td>Catch Rock Pokémon</td><td>5</td></tr>
+<tr><th scope="row">Rock challenge</th><td>Defeat wild Rock Pokémon</td><td>8</td></tr>
+<tr><th scope="row">Ground affinity</th><td>Catch Ground Pokémon</td><td>5</td></tr>
+<tr><th scope="row">Ground challenge</th><td>Defeat wild Ground Pokémon</td><td>8</td></tr>
+<tr><th scope="row">Poison affinity</th><td>Catch Poison Pokémon</td><td>5</td></tr>
+<tr><th scope="row">Poison challenge</th><td>Defeat wild Poison Pokémon</td><td>8</td></tr>
+<tr><th scope="row">Living album</th><td>Catch different species</td><td>8</td></tr>
+<tr><th scope="row">All fronts</th><td>Defeat different wild species</td><td>12</td></tr>
+<tr><th scope="row">Metamorphosis</th><td>Evolve different Pokémon</td><td>3</td></tr>
+<tr><th scope="row">Cartographer</th><td>Visit different biomes</td><td>8</td></tr>
+<tr><th scope="row">Field samples</th><td>Catch in different biomes</td><td>6</td></tr>
+<tr><th scope="row">Spectrum</th><td>Catch distinct primary types</td><td>7</td></tr>
+<tr><th scope="row">Heavyweights</th><td>Defeat wild Pokémon Lv. 10 or higher</td><td>8</td></tr>
+<tr><th scope="row">Order • Wheat</th><td>Deliver to the patron: Wheat</td><td>96</td></tr>
+<tr><th scope="row">Order • Carrots</th><td>Deliver to the patron: Carrots</td><td>128</td></tr>
+<tr><th scope="row">Order • Potatoes</th><td>Deliver to the patron: Potatoes</td><td>128</td></tr>
+<tr><th scope="row">Order • Honey bottles</th><td>Deliver to the patron: Honey bottles</td><td>10</td></tr>
+<tr><th scope="row">Order • Pumpkins</th><td>Deliver to the patron: Pumpkins</td><td>48</td></tr>
+<tr><th scope="row">Order • Bread</th><td>Deliver to the patron: Bread</td><td>40</td></tr>
+<tr><th scope="row">Order • Cooked salmon</th><td>Deliver to the patron: Cooked salmon</td><td>16</td></tr>
+<tr><th scope="row">Order • Amethyst shards</th><td>Deliver to the patron: Amethyst shards</td><td>48</td></tr>
+<tr><th scope="row">Order • Iron ingots</th><td>Deliver to the patron: Iron ingots</td><td>24</td></tr>
+<tr><th scope="row">Order • Copper ingots</th><td>Deliver to the patron: Copper ingots</td><td>64</td></tr>
+<tr><th scope="row">Order • Lapis lazuli</th><td>Deliver to the patron: Lapis lazuli</td><td>48</td></tr>
+<tr><th scope="row">Order • Redstone</th><td>Deliver to the patron: Redstone</td><td>96</td></tr>
+<tr><th scope="row">Order • Glass</th><td>Deliver to the patron: Glass</td><td>96</td></tr>
+<tr><th scope="row">Order • Books</th><td>Deliver to the patron: Books</td><td>16</td></tr>
+<tr><th scope="row">Order • Bricks</th><td>Deliver to the patron: Bricks</td><td>48</td></tr>
+<tr><th scope="row">Order • White wool</th><td>Deliver to the patron: White wool</td><td>40</td></tr></tbody></table></details></article>
+<article id="collection" class="large"><h2>Plush album</h2><p>Open <code>/collection</code> or menu page 1. Put the plush in your inventory, use <code>/collection don</code> and confirm. <strong>Donating permanently consumes one copy.</strong> Duplicates are refused. Giant and Shiny variants count separately when listed as separate entries among the 292 models.</p><table><thead><tr><th scope="col">Donations</th><th scope="col">Title</th><th scope="col">Exclusive</th></tr></thead><tbody><tr><th scope="row">1</th><td>First Stitch</td><td>—</td></tr>
+<tr><th scope="row">10</th><td>Plush Friend</td><td>Honey Bear</td></tr>
+<tr><th scope="row">30</th><td>Cotton Heart</td><td>Cotton Ball</td></tr>
+<tr><th scope="row">75</th><td>Fluff Artisan</td><td>Lavender Bunny</td></tr>
+<tr><th scope="row">150</th><td>Toy Keeper</td><td>—</td></tr>
+<tr><th scope="row">225</th><td>Velvet Crafter</td><td>Royal Ball</td></tr>
+<tr><th scope="row">292</th><td>Plush Master</td><td>Aurora Fox</td></tr></tbody></table><p>Equip a title in <code>/collection titres</code> to show it in the tab list. Titles from 30 donations onwards also grant an aura when equipped.</p><p>Claim each exclusive plush once in <code>/collection cadeaux</code> with a free slot. Display them in item frames. They do not count toward the 292. Both Ball skins unlock automatically at the workshop.</p></article>
+<article id="atelier"><h2>Ball workshop</h2><p>Speak to Professor Oak’s assistant in the lab and pick a party Pokémon. Each change costs <strong>1,000 CD</strong> without consuming a Ball.</p><table><thead><tr><th scope="col">Requirement</th><th scope="col">Unlock</th></tr></thead><tbody><tr><th scope="row">National Dex 100%</th><td>Master Ball</td></tr>
+<tr><th scope="row">Shiny Dex 25%</th><td>Beast Ball</td></tr>
+<tr><th scope="row">Shiny Dex 50%</th><td>Cherish Ball</td></tr>
+<tr><th scope="row">Shiny Dex 75%</th><td>Aurora</td></tr>
+<tr><th scope="row">Shiny Dex 100%</th><td>Cosmos</td></tr>
+<tr><th scope="row">10 beginner missions</th><td>Woodland</td></tr>
+<tr><th scope="row">15 intermediate missions</th><td>Ember</td></tr>
+<tr><th scope="row">20 hard missions</th><td>Storm</td></tr>
+<tr><th scope="row">30 / 225 plushies</th><td>Cotton / Royal</td></tr></tbody></table></article>
+<article id="shiny"><h2>Shiny odds</h2><table><thead><tr><th scope="col">Encounter</th><th scope="col">Base chance</th></tr></thead><tbody><tr><th scope="row">Wild Shiny</th><td>1 / 6,144</td></tr>
+<tr><th scope="row">Wild Ultra Shiny</th><td>1 / 24,576</td></tr>
+<tr><th scope="row">Raid Shiny</th><td>1 / 100</td></tr></tbody></table><p>Raids allow up to four players. Rare spawns and catches are announced in chat and on Discord.</p><p>Red stars identify Ultra Shinies on the minimap and in the PC. Wild Shiny, Ultra Shiny, legendary and mythical Pokémon are protected from fire and lava. Marshadow and Terapagos spawn half as often as under the previous setting.</p></article><article id="voyages"><h2>Travel and resource world</h2><p>Use <code>/spawn</code> for the plaza. <code>/rtp</code> stays in your dimension, with a 5-minute cooldown in the resource world and an hour elsewhere. Use <code>/rtp statut</code> or <code>/rtp annuler</code>. You cannot use <code>/back</code> to return to a raid or teleport during battle.</p><p>The resource world button returns you to your last position or finds a safe random spot if blocked. The map resets at the first restart after Monday midnight, Paris time. Claims and chest placement are disabled there.</p><p>Use <code>/sethome base</code>, <code>/home base</code> and <code>/home list</code> in the main world. The border is at ±10,000 blocks. TNT explosions are disabled.</p></article>
+<article id="dex"><h2>Pokédex progress</h2><p>Compare the National, Shiny and Ultra Shiny Dex on page 2. Open the first two for rewards. National progress determines your rank. Open the menu to count Ultra Shiny species already in your party and PC.</p></article>
+<article class="large" id="territoires"><h2>Claims</h2><p>Each square covers one 16 × 16 chunk from bottom to top. On the main world map select free squares to claim or your squares to release, then confirm. You can also use <code>/claim</code> and <code>/unclaim</code>. Set building, container and interaction permissions per guest. Each National Dex rank adds two chunks.</p><table>
+    <thead><tr><th scope="col">Rank</th><th scope="col">National Dex</th><th scope="col">Limit</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Dresseur</th><td>Start</td><td>6 chunks</td></tr>
+      <tr><th scope="row">Confirmé</th><td>15 %</td><td>8 chunks</td></tr>
+      <tr><th scope="row">Expert</th><td>30 %</td><td>10 chunks</td></tr>
+      <tr><th scope="row">Vétéran</th><td>50 %</td><td>12 chunks</td></tr>
+      <tr><th scope="row">Élite</th><td>70 %</td><td>14 chunks</td></tr>
+      <tr><th scope="row">Maître</th><td>90 %</td><td>16 chunks</td></tr>
+      <tr><th scope="row">Légende</th><td>100 %</td><td>18 chunks</td></tr>
+    </tbody>
+  </table>
+</article><article id="excavation" class="large"><h2>Excavation</h2><p>In survival in the main world, aim at opposite corners within six blocks using <code>/excavation pos1</code> and <code>/excavation pos2</code>. Check the outline. Maximum size is 64 × 32 × 64 with up to 65,536 positions. Optionally select an opened container with <code>/excavation coffre</code>. Otherwise drops land on the ground.</p><p>Use <code>/excavation</code> to send up to three Rock, Ground or Steel Pokémon. They can remove sand, gravel, dirt, water and lava sources. Stay within 96 blocks of both corners and storage. Use <code>/excavation statut</code> or <code>/excavation stop</code>.</p></article>
+<article id="echanges"><h2>Trades and GTS</h2><p>Use <code>/gts</code> to list items or Pokémon. Enter your price in CD and confirm. If your Pokémon changed, reopen the listing and select it again.</p><p>Use <code>/miracle</code> once a day. At the lab, Professor Oak trades five Shinies for a random Shiny or five Ultra Shinies for a random Ultra Shiny.</p></article>
+<article id="concours"><h2>Contest palace</h2><p>Follow the path from spawn. Dress up your Pokémon and prepare for the dance. The judges keep their preferences secret. Spectators can watch from the stands.</p></article>
+</main><p id="empty" hidden>No results. Try another word.</p><footer><a href="#">Back to top ↑</a></footer><script>
+const input=document.querySelector('#q'),cards=[...document.querySelectorAll('article')],norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+for(const c of cards){const h=c.querySelector('h2'),a=document.createElement('a');a.textContent=h.textContent;a.href='#'+c.id;h.replaceChildren(a)}
+
+input.hidden=false
+const groups=[...document.querySelectorAll('details')]
+function filter(){
+ const q=norm(input.value.trim())
+ for(const c of cards)c.hidden=!norm(c.textContent).includes(q)
+ let total=0
+ for(const g of groups){
+ const all=norm(g.querySelector('summary').firstChild.textContent).includes(q)
+ let count=0
+ for(const r of g.querySelectorAll('tbody tr')){
+ r.hidden=!(all||norm(r.textContent).includes(q))
+ if(!r.hidden)count++
+ }
+ g.querySelector('span').textContent=count
+ g.hidden=!count
+ g.open=!!q&&!!count
+ total+=count
+ }
+ const catalog=document.getElementById('catalogue')
+ if(total)catalog.hidden=false
+ if(!catalog.hidden&&!total)for(const g of groups){g.hidden=false;for(const r of g.querySelectorAll('tbody tr'))r.hidden=false;g.querySelector('span').textContent=g.querySelectorAll('tbody tr').length}
+ document.querySelector('#empty').hidden=cards.some(c=>!c.hidden)
+}
+input.oninput=filter
+function navigate(hash){
+ input.value=''
+ filter()
+ const g=document.getElementById(hash.slice(1))
+ if(g?.tagName==='DETAILS')g.open=true
+ if(g)g.scrollIntoView()
+}
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.onclick=()=>navigate(a.hash))
+window.onhashchange=()=>navigate(location.hash)
+document.querySelector('.lang').href+=location.hash
+if(location.hash)navigate(location.hash)
+</script></html>
