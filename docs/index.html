@@ -4,64 +4,340 @@
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:1080px;padding:4vw;color:#f7f6ff;background:radial-gradient(ellipse at 80% 0,#30266b,transparent 45%),#0c0c21;font:17px/1.6 system-ui}header{padding:2rem 0}h1{font-size:clamp(2rem,7vw,5rem);letter-spacing:-.055em;line-height:1;margin:18px 0}strong,h1 span{color:#eba9ff}a,small,code{color:#7aebff}small{font-weight:bold;letter-spacing:.14em}p{color:#cecee9;margin:.7em 0}nav{display:flex;gap:12px;flex-wrap:wrap}nav a,input{border-radius:10px;background:#282450;color:white;padding:10px 16px;text-decoration:none;border:1px solid #625da0}nav a:first-child{background:#96ecff;color:#0c1031;font-weight:700}a:hover{text-decoration:underline}input{width:100%;margin:1rem 0;font:inherit;background:#14142f}input::placeholder{color:#bab6d8}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr));gap:16px}article{padding:22px;border:1px solid #39376b;background:#181837;border-radius:16px}article:target{border-color:#95f0ff}h2{font-size:1.28rem;margin:0}h2 a{color:inherit;text-decoration:none}h2 a:hover{color:#ecadff}code{font-size:.96em;background:#0d1029;padding:2px 5px;border-radius:4px}footer{margin:2em 0} 
 article.large{grid-column:1/-1}h3{margin:1.35rem 0 .45rem;font-size:1.08rem;color:#eba9ff}ol{padding-left:1.4rem;color:#cecee9}li+li{margin-top:.45rem}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.95rem}caption{text-align:left;font-weight:bold;color:#eba9ff;padding-bottom:.55em}th,td{text-align:left;padding:.45em .65em;border-bottom:1px solid #39376b}thead th{color:#7aebff;background:#22204a}tbody th{font-weight:500}td:last-child{white-space:nowrap}article[hidden]{display:none}
+
+article{min-width:0;overflow-wrap:anywhere}html{scroll-padding-top:12px}summary{cursor:pointer;font-weight:bold;color:#96ecff;padding:.8em 0}details{border-top:1px solid #47446e}details:target summary{color:#ffcb79}td:last-child{text-align:right}details td:last-child{font-weight:bold;color:#ffe09f}details th:first-child{width:32%}.pools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(255px,100%),1fr));gap:20px}.pools th,.pools td{padding:.44em .3em}.pools td{text-align:right}.pools h3{margin-top:0}.pools section{background:#12122d;border-radius:12px;padding:12px}.lang{float:right}nav a{padding:7px 12px}#collection td:last-child{white-space:normal;text-align:left}tr:hover{background:#272552}article:has(details){align-self:start}a:focus-visible,summary:focus-visible{outline:2px solid #ffe09f} @media(max-width:600px){article{padding:12px}th,td{font-size:.84rem;padding:.45em .28em}nav{gap:6px}body{font-size:16px}nav a{font-size:14px}.lang{float:none;display:block}#territoires td:last-child{white-space:normal}}
 </style>
-<header><small>KNITEVERSE　✦　WIKI DES JOUEURS</small><h1>Guide du <span>dresseur</span></h1>
-<p>COBBLEVERSE · Minecraft Java 1.21.1 · Fabric</p>
-<nav><a href="#connexion">Installation</a><a href="https://github.com/Shadapin/KniteVerseClientMod/releases/latest/download/kniteverse-client.jar">Télécharger le mod</a><a href="#excavation">Excavation</a><a href="#territoires">Territoires</a><a href="#shiny">Taux Shiny</a><a href="#caisses">Clés de caisses</a><a href="#missions">Missions</a><a href="#dex">Pokédex</a><a href="https://discord.gg/QCnFvNm">Discord</a></nav></header>
-<input hidden id="q" type="search" aria-label="Rechercher dans le wiki" placeholder="Rechercher une commande, une activité, une récompense…">
-<main>
-<article id="connexion"><h2>Installer Cobbleverse et rejoindre KniteVerse</h2>
+<header><a class="lang" href="en.html">English</a><small>KNITEVERSE　✦　1.9.14</small><h1>Guide du <span>dresseur</span></h1><p>COBBLEVERSE · Minecraft Java 1.21.1 · Fabric</p><nav><a href="#connexion">Installation</a><a href="https://github.com/Shadapin/KniteVerseClientMod/releases/latest/download/kniteverse-client.jar">Télécharger le mod</a><a href="#caisses">Taux des clés</a><a href="#missions">Récompenses</a><a href="#catalogue">275 missions</a><a href="#difficile">118 difficiles</a><a href="#collection">Peluches</a><a href="#atelier">Atelier</a><a href="#shiny">Taux Shiny</a><a href="#voyages">Voyages</a><a href="#territoires">Territoires</a><a href="#excavation">Excavation</a><a href="#dex">Pokédex</a><a href="https://discord.gg/QCnFvNm">Discord</a></nav></header><input hidden id="q" type="search" aria-label="Recherche / Search" placeholder="Chercher une mission, une commande, une récompense…"><main><article id="connexion" class="large"><h2>Installer Cobbleverse et rejoindre KniteVerse</h2>
 <p>Il te faut le modpack <strong>Cobbleverse</strong> et un seul mod supplémentaire, <strong>KniteVerse Client</strong>. Si tu joues déjà à Cobbleverse, passe directement à l’étape 2.</p>
 <ol>
 <li><strong>Installe <a href="https://modrinth.com/modpack/cobbleverse">Cobbleverse</a></strong> depuis ton lanceur Minecraft Java. Choisis la version pour Minecraft 1.21.1 avec Cobblemon 1.8.4.</li>
 <li><strong>Ferme Minecraft</strong> et <a href="https://github.com/Shadapin/KniteVerseClientMod/releases/latest/download/kniteverse-client.jar">télécharge KniteVerse Client</a>. Dans ton lanceur, ouvre le dossier du profil Cobbleverse, puis le dossier <code>mods</code>. Glisse <code>kniteverse-client.jar</code> dedans sans le décompresser. Garde une seule copie du mod.</li>
 <li><strong>Lance le profil Cobbleverse</strong> et clique sur « Jouer sur KniteVerse ». Tu peux aussi ajouter <code>kniteverse.craft.gg</code> dans Multijoueur.</li>
 </ol>
-<p>Les textures KniteVerse sont incluses. Quand une mise à jour est prête, ferme puis relance Minecraft pour l’appliquer.</p></article>
-<article id="menu"><h2>Prendre ses repères</h2><p>Appuie sur <code>G</code> ou tape <code>/menu</code>. Tu peux modifier la touche dans les contrôles de Minecraft.</p><p>Ouvre <strong>Mon profil</strong> pour consulter ton grade, tes avantages et le bilan de tes missions. Les réglages du HUD permettent de personnaliser les informations à l’écran.</p></article>
-<article id="missions"><h2>Missions</h2><p>Dans <code>/missions</code>, choisis <strong>Épingler</strong> puis clique sur une mission. Une barre suit ton objectif en jeu. Pour changer, épingle une autre mission. Utilise <strong>Désépingler</strong> ou <code>/missions 0</code> pour masquer la barre.</p><p>Les trois missions quotidiennes donnent respectivement une clé Peluche, trois Super Bonbons et cinq Cherish Balls. La mission hebdomadaire est en bas. Ouvre la fiche de la mission terminée pour réclamer ta récompense avant le renouvellement.</p></article>
-<article id="dex"><h2>Les trois Pokédex</h2><p>Dans <strong>Progression Pokédex</strong>, compare tes collections Nationale, Shiny et Ultra Shiny. Les boutons des deux premiers Dex ouvrent leurs récompenses. Ton grade dépend du Pokédex national.</p><p>Le compteur Ultra Shiny enregistre chaque espèce une fois. Ouvre le menu pour recenser aussi les Ultra Shiny déjà dans ton équipe et ton PC.</p></article>
-<article id="excavation"><h2>Excavation automatique</h2>
-<p>En survie dans le monde principal, confie un chantier à un Pokémon <strong>Roche, Sol ou Acier</strong> de ton équipe. Par exemple, Minotaupe peut extraire la pierre et les minerais pendant que tu construis à proximité.</p>
-<ol>
-<li>Vise un bloc à moins de 6 blocs et tape <code>/excavation pos1</code>. Vise ensuite le coin opposé, à l’autre hauteur, et tape <code>/excavation pos2</code>. Les deux blocs font partie de la sélection.</li>
-<li>Place un coffre simple hors de la salle, ouvre-le puis referme-le. Vise-le et tape <code>/excavation coffre</code>. Pour une grande salle, place un entonnoir dessous vers un stockage plus grand.</li>
-<li>Ouvre <code>/excavation</code> ou clique sur <strong>Excavation</strong> dans le menu Dresseur, choisis un Pokémon en forme et clique sur <strong>Lancer l’excavation</strong>. Tu peux aussi définir les coins et le coffre dans ce menu en visant le bloc avant de l’ouvrir.</li>
-</ol>
-<p><strong>Exemple pour 50 × 50 au sol et 6 de haut.</strong> Choisis les coins X 200, Y 70, Z 200 et X 249, Y 65, Z 249. Cela représente 15 000 positions. La limite est de 64 blocs par côté, 32 en hauteur et 65 536 positions au total.</p>
-<p><strong>Vérifie la zone avant de lancer.</strong> Le premier coin apparaît en vert et le second en violet. Le contour bleu clair délimite les blocs sélectionnés, même derrière les murs. Un contour rouge indique que la zone dépasse les limites de taille. Le menu affiche la largeur, la hauteur, la profondeur et le volume de la sélection.</p>
-<p>Toi seul vois cet aperçu. Il disparaît après 2 minutes ou au lancement du chantier. Rouvre <code>/excavation</code> pour le revoir ou choisis « Effacer la sélection » pour le retirer.</p><p><strong>Un plafond trop haut ?</strong> Le Pokémon privilégie les blocs les plus proches de lui. Si un bloc reste hors de portée, il le mine à distance, même au-dessus de sa tête. Un obstacle ne met plus fin au chantier. La taille et le niveau du Pokémon ainsi que la dureté du bloc déterminent la durée de la frappe.</p><p>Il extrait notamment la roche, la terre et les minerais classiques. Il ignore les liquides, les conteneurs, les machines et les blocs hors de sa liste. Les blocs de construction en pierre naturelle peuvent être extraits. Vérifie les coins avant de lancer.</p>
-<p>Rouvre le menu pour suivre la progression ou arrêter le chantier. <code>/excavation statut</code> affiche la progression. <code>/excavation stop</code> arrête le travail. Si le coffre est plein, libère de la place dans les 5 minutes pour une reprise automatique.</p>
-<p>Travaille hors du spawn et du palais, sur tes propres claims ou en terrain libre. Reste à 96 blocs maximum des deux coins et du coffre, avec la zone chargée. Une déconnexion, un combat, un changement de dimension, un rappel ou le retrait du coffre arrêtent le chantier. Les ressources déjà déposées restent dans le coffre.</p>
-</article>
-<article id="voyages"><h2>Voyages et maisons</h2><p><code>/spawn</code> rejoint la place centrale. <code>/rtp</code> cherche une destination dans ta dimension actuelle, y compris dans le Nether et l’End. Reste à pied et dans la même dimension pendant la recherche. Tu peux utiliser <code>/rtp statut</code> ou <code>/rtp annuler</code>. Le délai d’une heure est commun à toutes les dimensions et commence après une téléportation réussie. <code>/back</code> permet de revenir à ta position précédente.</p><p>À ta base, tape <code>/sethome base</code>. Pour y retourner, utilise <code>/home base</code>. Consulte tes destinations avec <code>/home list</code>.</p></article>
-<article id="territoires" class="large">
-  <h2>Territoires</h2>
-  <p>Tu commences avec <strong>6 chunks à protéger</strong>. Sur la carte, chaque carré représente un chunk de 16 × 16 blocs, protégé sur toute sa hauteur.</p>
-  <h3>Protéger ou libérer plusieurs chunks</h3>
-  <ol>
-    <li>Dans le monde principal, ouvre <strong>Menu → Territoires</strong>. La carte montre les 25 chunks autour de toi. Survole un carré pour lire ses coordonnées.</li>
-    <li>Clique sur des carrés libres pour les protéger ou sur tes carrés pour les libérer. Le contour doré indique ta sélection. Reclique sur une case pour la retirer.</li>
-    <li>Choisis <strong>Claim</strong> ou <strong>Unclaim</strong>, vérifie le nouveau solde, puis confirme. Unclaim rend immédiatement le crédit. Les terrains occupés et les zones protégées, comme le spawn, sont bloqués.</li>
-  </ol>
-  <p><code>/claim</code> protège le chunk où tu te tiens et <code>/unclaim</code> le libère s’il t’appartient. <code>/autoclaim on</code> protège les chunks libres traversés, à raison d’un crédit par carré. Coupe-le avec <code>/autoclaim off</code>.</p>
-  <h3>Gagner des chunks</h3>
-  <p>Chaque grade du Pokédex <strong>national</strong> ajoute 2 chunks. Le temps de jeu rapporte aussi l’équivalent d’un chunk toutes les 2 h 08 environ, jusqu’au plafond de gain automatique.</p>
-  <table>
-    <thead><tr><th scope="col">Grade</th><th scope="col">Pokédex national</th><th scope="col">Départ + bonus</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">Dresseur</th><td>Départ</td><td>6 chunks</td></tr>
-      <tr><th scope="row">Confirmé</th><td>15 %</td><td>8 chunks</td></tr>
-      <tr><th scope="row">Expert</th><td>30 %</td><td>10 chunks</td></tr>
-      <tr><th scope="row">Vétéran</th><td>50 %</td><td>12 chunks</td></tr>
-      <tr><th scope="row">Élite</th><td>70 %</td><td>14 chunks</td></tr>
-      <tr><th scope="row">Maître</th><td>90 %</td><td>16 chunks</td></tr>
-      <tr><th scope="row">Légende</th><td>100 %</td><td>18 chunks</td></tr>
-    </tbody>
-  </table>
-</article>
-<article id="echanges"><h2>Échanges et GTS</h2><p>Utilise <code>/gts</code> pour acheter ou vendre un Pokémon contre des CobbleDollars. Vérifie le prix avant de confirmer.</p><p><code>/miracle</code> permet un échange surprise par jour. Au labo, le professeur propose aussi d’échanger cinq Shiny contre un Shiny aléatoire, ou cinq Ultra Shiny contre un Ultra Shiny. Choisis bien ceux que tu acceptes de perdre.</p></article>
-<article id="concours"><h2>Palais des concours</h2><p>Suis le chemin du spawn jusqu’au palais. Le bouton <strong>Concours</strong> ouvre l’interface. Choisis ton Pokémon, compose son look et prépare-toi pour la danse. Le jury garde ses préférences secrètes.</p><p>Tu peux aussi assister au spectacle depuis les gradins.</p></article>
+<p>Les textures KniteVerse sont incluses. Quand une mise à jour est prête, ferme puis relance Minecraft pour l’appliquer.</p></article><article id="menu"><h2>Prendre ses repères</h2><p>Ouvre <code>/menu</code> ou appuie sur <code>G</code> (touche modifiable). La première page regroupe les voyages, les territoires, la collection et les titres. Utilise la flèche pour retrouver ton profil, le Pokédex, le grade, le HUD, les réglages et le wiki en page 2.</p><p><code>/wiki</code> ouvre ce guide. <code>/wiki squirtle</code> indique où trouver Carapuce et comment le faire évoluer.</p></article>
+<article id="caisses" class="large"><h2>Clés de caisses en exploration</h2><p>Chaque type de clé a son propre tirage à la génération du butin éligible, notamment dans les coffres et tonneaux. Rouvrir le même butin ne relance aucun tirage. Les pourcentages sont arrondis.</p><table><thead><tr><th scope="col">Clé</th><th scope="col">Taux exact</th><th scope="col">Chance</th></tr></thead><tbody><tr><th scope="row">Clé Peluche</th><td>1 / 512</td><td>0,1953 %</td></tr>
+<tr><th scope="row">Clé Shiny</th><td>1 / 832</td><td>0,1202 %</td></tr>
+<tr><th scope="row">Clé Légendaire</th><td>1 / 1 088</td><td>0,0919 %</td></tr>
+<tr><th scope="row">Clé Ultra Shiny</th><td>1 / 1 472</td><td>0,0679 %</td></tr>
+<tr><th scope="row">Clé Légendaire Shiny</th><td>1 / 2 048</td><td>0,0488 %</td></tr></tbody></table><p>Au spawn, chaque ouverture des quatre premières caisses a <strong>3 %</strong> de chances de remplacer le lot par une clé du rang suivant. Peluche → Shiny → Légendaire → Ultra Shiny → Légendaire Shiny. La dernière caisse donne toujours son lot.</p></article>
+<article id="missions" class="large"><h2>Commanditaire · Récompenses des missions</h2><p>Au <code>/spawn</code>, parle au Commanditaire en <code>7 72 -7</code>. Choisis une seule affiche parmi 4 débutantes, 3 intermédiaires et 2 difficiles. Suis ta progression sur le HUD ou avec <code>/missions</code>, puis retourne le voir pour réclamer ton lot. Les missions sont illimitées.</p><p>Chaque mission rapporte les CD indiqués et <strong>un seul lot tiré au hasard</strong>. Les clés garanties s’ajoutent au tirage. Chaque difficulté a son propre compteur.</p><div class="pools"><section><h3>Débutant</h3><p><b>250 CD</b> + un lot</p><table><thead><tr><th scope="col">Lot</th><th scope="col">Qté</th><th scope="col">Chance</th></tr></thead><tbody><tr><th scope="row">Vitamine EV</th><td>2</td><td>18 %</td></tr>
+<tr><th scope="row">Super Ball</th><td>10</td><td>16 %</td></tr>
+<tr><th scope="row">Mémoire Ball (Cherish)</th><td>5</td><td>13,2 %</td></tr>
+<tr><th scope="row">Clé Peluche</th><td>1</td><td>13 %</td></tr>
+<tr><th scope="row">Super Bonbon</th><td>2</td><td>13 %</td></tr>
+<tr><th scope="row">Hyper Ball</th><td>6</td><td>10 %</td></tr>
+<tr><th scope="row">Super Potion</th><td>4</td><td>8 %</td></tr>
+<tr><th scope="row">Rapide Ball</th><td>5</td><td>7 %</td></tr>
+<tr><th scope="row">Clé Shiny</th><td>1</td><td>1,8 %</td></tr></tbody></table><p>En plus, toutes les 6 missions de ce niveau, tu gagnes une clé Peluche.</p></section><section><h3>Intermédiaire</h3><p><b>900 CD</b> + un lot</p><table><thead><tr><th scope="col">Lot</th><th scope="col">Qté</th><th scope="col">Chance</th></tr></thead><tbody><tr><th scope="row">Clé Peluche</th><td>2</td><td>20 %</td></tr>
+<tr><th scope="row">Vitamine EV</th><td>5</td><td>15 %</td></tr>
+<tr><th scope="row">Hyper Ball</th><td>16</td><td>13,5 %</td></tr>
+<tr><th scope="row">Super Bonbon</th><td>5</td><td>11 %</td></tr>
+<tr><th scope="row">Clé Shiny</th><td>1</td><td>10,5 %</td></tr>
+<tr><th scope="row">Mémoire Ball (Cherish)</th><td>12</td><td>10,1 %</td></tr>
+<tr><th scope="row">Multi Exp</th><td>1</td><td>9 %</td></tr>
+<tr><th scope="row">Rappel</th><td>4</td><td>5 %</td></tr>
+<tr><th scope="row">Sombre Ball</th><td>12</td><td>5 %</td></tr>
+<tr><th scope="row">Clé Légendaire</th><td>1</td><td>0,9 %</td></tr></tbody></table><p>En plus, toutes les 5 missions de ce niveau, tu gagnes une clé Shiny.</p></section><section><h3>Difficile</h3><p><b>2 400 CD</b> + un lot</p><table><thead><tr><th scope="col">Lot</th><th scope="col">Qté</th><th scope="col">Chance</th></tr></thead><tbody><tr><th scope="row">Clé Shiny</th><td>1</td><td>28,5 %</td></tr>
+<tr><th scope="row">Mémoire Ball (Cherish)</th><td>24</td><td>14,7 %</td></tr>
+<tr><th scope="row">Super Bonbon</th><td>10</td><td>14,5 %</td></tr>
+<tr><th scope="row">Multi Exp</th><td>1</td><td>10,5 %</td></tr>
+<tr><th scope="row">Vitamine EV</th><td>10</td><td>10 %</td></tr>
+<tr><th scope="row">Rappel Max</th><td>6</td><td>7 %</td></tr>
+<tr><th scope="row">Pilule Talent</th><td>1</td><td>6 %</td></tr>
+<tr><th scope="row">Clé Légendaire</th><td>1</td><td>3 %</td></tr>
+<tr><th scope="row">Master Ball</th><td>1</td><td>3 %</td></tr>
+<tr><th scope="row">Capsule d’argent (IV)</th><td>1</td><td>1 %</td></tr>
+<tr><th scope="row">Clé Ultra Shiny</th><td>1</td><td>0,9 %</td></tr>
+<tr><th scope="row">Clé Légendaire Shiny</th><td>1</td><td>0,9 %</td></tr></tbody></table><p>En plus, toutes les 4 missions de ce niveau, tu gagnes une clé Shiny.</p></section></div><p>Pour un lot de vitamines EV, le jeu choisit un seul type à parts égales parmi PV Plus, Protéine, Fer, Calcium, Zinc et Carbone. La Pilule Talent et la capsule IV sont deux lots distincts.</p></article>
+<article id="catalogue" class="large"><h2>Catalogue des 275 missions</h2><p>Ouvre une difficulté ou cherche un nom dans la barre en haut. La cible compte ce que demande la ligne, par exemple des biomes distincts ou des captures. Pour les séries de trois types, elle indique le total de captures. Les commandes consomment les objets livrés.</p><details id="difficile"><summary>Difficile · <span>118</span></summary><table><thead><tr><th scope="col">Mission</th><th scope="col">Objectif</th><th scope="col">Cible</th></tr></thead><tbody><tr><th scope="row">Sur les traces du mythe</th><td>Capturer un légendaire ou fabuleux</td><td>1</td></tr>
+<tr><th scope="row">Chasse aux étoiles</th><td>Capturer des Shiny ou Ultra Shiny</td><td>3</td></tr>
+<tr><th scope="row">Observatoire</th><td>Capturer en altitude (Y ≥ 100), espèces distinctes</td><td>10</td></tr>
+<tr><th scope="row">Sous la roche</th><td>Vaincre sous Y 40, espèces distinctes</td><td>12</td></tr>
+<tr><th scope="row">Crépuscule</th><td>Capturer de nuit dans différents biomes</td><td>8</td></tr>
+<tr><th scope="row">Poids lourds</th><td>Vaincre des espèces distinctes de niveau 40+</td><td>14</td></tr>
+<tr><th scope="row">Doubles de minuit</th><td>Vaincre la nuit, doubles types distincts</td><td>10</td></tr>
+<tr><th scope="row">Pouponnière</th><td>Capturer des espèces différentes de niveau 10 max</td><td>12</td></tr>
+<tr><th scope="row">Grand safari</th><td>Vaincre des Barons dans différents biomes</td><td>4</td></tr>
+<tr><th scope="row">Évolution plurielle</th><td>Évoluer vers différents types principaux</td><td>7</td></tr>
+<tr><th scope="row">Réserve Normal</th><td>Capturer le type Normal dans différents biomes</td><td>5</td></tr>
+<tr><th scope="row">Réserve Feu</th><td>Capturer le type Feu dans différents biomes</td><td>5</td></tr>
+<tr><th scope="row">Réserve Eau</th><td>Capturer le type Eau dans différents biomes</td><td>5</td></tr>
+<tr><th scope="row">Réserve Plante</th><td>Capturer le type Plante dans différents biomes</td><td>5</td></tr>
+<tr><th scope="row">Réserve Électrik</th><td>Capturer le type Électrik dans différents biomes</td><td>5</td></tr>
+<tr><th scope="row">Réserve Insecte</th><td>Capturer le type Insecte dans différents biomes</td><td>5</td></tr>
+<tr><th scope="row">Réserve Vol</th><td>Capturer le type Vol dans différents biomes</td><td>5</td></tr>
+<tr><th scope="row">Réserve Roche</th><td>Capturer le type Roche dans différents biomes</td><td>5</td></tr>
+<tr><th scope="row">Réserve Sol</th><td>Capturer le type Sol dans différents biomes</td><td>5</td></tr>
+<tr><th scope="row">Réserve Poison</th><td>Capturer le type Poison dans différents biomes</td><td>5</td></tr>
+<tr><th scope="row">Réserve Combat</th><td>Capturer le type Combat dans différents biomes</td><td>5</td></tr>
+<tr><th scope="row">Réserve Glace</th><td>Capturer le type Glace dans différents biomes</td><td>5</td></tr>
+<tr><th scope="row">Réserve Psy</th><td>Capturer le type Psy dans différents biomes</td><td>5</td></tr>
+<tr><th scope="row">Réserve Ténèbres</th><td>Capturer le type Ténèbres dans différents biomes</td><td>5</td></tr>
+<tr><th scope="row">Réserve Spectre</th><td>Capturer le type Spectre dans différents biomes</td><td>5</td></tr>
+<tr><th scope="row">Réserve Acier</th><td>Capturer le type Acier dans différents biomes</td><td>5</td></tr>
+<tr><th scope="row">Réserve Fée</th><td>Capturer le type Fée dans différents biomes</td><td>5</td></tr>
+<tr><th scope="row">Réserve Dragon</th><td>Capturer le type Dragon dans différents biomes</td><td>5</td></tr>
+<tr><th scope="row">Les trois départs</th><td>Capturer en boucle : Feu → Eau → Plante (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Âge de fer</th><td>Capturer en boucle : Roche → Sol → Acier (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Sous la canopée</th><td>Capturer en boucle : Insecte → Vol → Normal (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Mauvais rêves</th><td>Capturer en boucle : Psy → Ténèbres → Spectre (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Herbier toxique</th><td>Capturer en boucle : Poison → Plante → Insecte (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Avis de tempête</th><td>Capturer en boucle : Eau → Électrik → Vol (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Corps et esprit</th><td>Capturer en boucle : Combat → Psy → Normal (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Source de vie</th><td>Capturer en boucle : Roche → Eau → Plante (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Retour sur terre</th><td>Capturer en boucle : Normal → Vol → Sol (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Clairière enchantée</th><td>Capturer en boucle : Plante → Fée → Eau (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">La banquise</th><td>Capturer en boucle : Eau → Glace → Roche (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Bal masqué</th><td>Capturer en boucle : Spectre → Fée → Ténèbres (7 cycles)</td><td>21</td></tr>
+<tr><th scope="row">Quart de nuit</th><td>Capturer la nuit</td><td>21</td></tr>
+<tr><th scope="row">Patrouille solaire</th><td>Vaincre des sauvages de jour</td><td>21</td></tr>
+<tr><th scope="row">Sous la surface</th><td>Capturer sous Y 50</td><td>21</td></tr>
+<tr><th scope="row">Au grand air</th><td>Capturer à Y 90 ou plus</td><td>21</td></tr>
+<tr><th scope="row">Jeu de doubles</th><td>Capturer des doubles types</td><td>21</td></tr>
+<tr><th scope="row">À l’état pur</th><td>Vaincre des sauvages mono-types</td><td>21</td></tr>
+<tr><th scope="row">La relève</th><td>Capturer au niveau 15 ou moins</td><td>21</td></tr>
+<tr><th scope="row">Les inséparables</th><td>Espèces distinctes, deux captures par espèce</td><td>14</td></tr>
+<tr><th scope="row">Arbre généalogique</th><td>Évoluer vers des espèces distinctes</td><td>10</td></tr>
+<tr><th scope="row">Double enquête</th><td>Espèces distinctes, capturer puis vaincre chaque espèce</td><td>14</td></tr>
+<tr><th scope="row">Tournoi des types</th><td>Battre des types principaux distincts</td><td>14</td></tr>
+<tr><th scope="row">Safari de combat</th><td>Vaincre dans des biomes distincts</td><td>14</td></tr>
+<tr><th scope="row">Escalier vivant</th><td>Capturer à des niveaux distincts</td><td>21</td></tr>
+<tr><th scope="row">À chacun sa taille</th><td>Battre à des niveaux adverses distincts</td><td>21</td></tr>
+<tr><th scope="row">Atlas des duos</th><td>Capturer des doubles types différents</td><td>21</td></tr>
+<tr><th scope="row">Collection pure</th><td>Capturer des espèces mono-types distinctes</td><td>21</td></tr>
+<tr><th scope="row">Bestiaire lunaire</th><td>Battre de nuit des espèces distinctes</td><td>21</td></tr>
+<tr><th scope="row">Album solaire</th><td>Capturer de jour des espèces distinctes</td><td>21</td></tr>
+<tr><th scope="row">Affinité Normal</th><td>Capturer des Pokémon de type Normal</td><td>20</td></tr>
+<tr><th scope="row">Défi Normal</th><td>Vaincre des sauvages de type Normal</td><td>32</td></tr>
+<tr><th scope="row">Affinité Feu</th><td>Capturer des Pokémon de type Feu</td><td>20</td></tr>
+<tr><th scope="row">Défi Feu</th><td>Vaincre des sauvages de type Feu</td><td>32</td></tr>
+<tr><th scope="row">Affinité Eau</th><td>Capturer des Pokémon de type Eau</td><td>20</td></tr>
+<tr><th scope="row">Défi Eau</th><td>Vaincre des sauvages de type Eau</td><td>32</td></tr>
+<tr><th scope="row">Affinité Plante</th><td>Capturer des Pokémon de type Plante</td><td>20</td></tr>
+<tr><th scope="row">Défi Plante</th><td>Vaincre des sauvages de type Plante</td><td>32</td></tr>
+<tr><th scope="row">Affinité Électrik</th><td>Capturer des Pokémon de type Électrik</td><td>20</td></tr>
+<tr><th scope="row">Défi Électrik</th><td>Vaincre des sauvages de type Électrik</td><td>32</td></tr>
+<tr><th scope="row">Affinité Insecte</th><td>Capturer des Pokémon de type Insecte</td><td>20</td></tr>
+<tr><th scope="row">Défi Insecte</th><td>Vaincre des sauvages de type Insecte</td><td>32</td></tr>
+<tr><th scope="row">Affinité Vol</th><td>Capturer des Pokémon de type Vol</td><td>20</td></tr>
+<tr><th scope="row">Défi Vol</th><td>Vaincre des sauvages de type Vol</td><td>32</td></tr>
+<tr><th scope="row">Affinité Roche</th><td>Capturer des Pokémon de type Roche</td><td>20</td></tr>
+<tr><th scope="row">Défi Roche</th><td>Vaincre des sauvages de type Roche</td><td>32</td></tr>
+<tr><th scope="row">Affinité Sol</th><td>Capturer des Pokémon de type Sol</td><td>20</td></tr>
+<tr><th scope="row">Défi Sol</th><td>Vaincre des sauvages de type Sol</td><td>32</td></tr>
+<tr><th scope="row">Affinité Poison</th><td>Capturer des Pokémon de type Poison</td><td>20</td></tr>
+<tr><th scope="row">Défi Poison</th><td>Vaincre des sauvages de type Poison</td><td>32</td></tr>
+<tr><th scope="row">Affinité Combat</th><td>Capturer des Pokémon de type Combat</td><td>12</td></tr>
+<tr><th scope="row">Défi Combat</th><td>Vaincre des sauvages de type Combat</td><td>24</td></tr>
+<tr><th scope="row">Affinité Glace</th><td>Capturer des Pokémon de type Glace</td><td>12</td></tr>
+<tr><th scope="row">Défi Glace</th><td>Vaincre des sauvages de type Glace</td><td>24</td></tr>
+<tr><th scope="row">Affinité Psy</th><td>Capturer des Pokémon de type Psy</td><td>12</td></tr>
+<tr><th scope="row">Défi Psy</th><td>Vaincre des sauvages de type Psy</td><td>24</td></tr>
+<tr><th scope="row">Affinité Ténèbres</th><td>Capturer des Pokémon de type Ténèbres</td><td>12</td></tr>
+<tr><th scope="row">Défi Ténèbres</th><td>Vaincre des sauvages de type Ténèbres</td><td>24</td></tr>
+<tr><th scope="row">Affinité Spectre</th><td>Capturer des Pokémon de type Spectre</td><td>12</td></tr>
+<tr><th scope="row">Défi Spectre</th><td>Vaincre des sauvages de type Spectre</td><td>24</td></tr>
+<tr><th scope="row">Affinité Acier</th><td>Capturer des Pokémon de type Acier</td><td>12</td></tr>
+<tr><th scope="row">Défi Acier</th><td>Vaincre des sauvages de type Acier</td><td>24</td></tr>
+<tr><th scope="row">Affinité Fée</th><td>Capturer des Pokémon de type Fée</td><td>12</td></tr>
+<tr><th scope="row">Défi Fée</th><td>Vaincre des sauvages de type Fée</td><td>24</td></tr>
+<tr><th scope="row">Affinité Dragon</th><td>Capturer des Pokémon de type Dragon</td><td>12</td></tr>
+<tr><th scope="row">Défi Dragon</th><td>Vaincre des sauvages de type Dragon</td><td>24</td></tr>
+<tr><th scope="row">Album vivant</th><td>Capturer des espèces différentes</td><td>32</td></tr>
+<tr><th scope="row">Sur tous les fronts</th><td>Vaincre des espèces sauvages différentes</td><td>48</td></tr>
+<tr><th scope="row">Métamorphose</th><td>Faire évoluer des Pokémon distincts</td><td>12</td></tr>
+<tr><th scope="row">Cartographe</th><td>Visiter des biomes différents</td><td>22</td></tr>
+<tr><th scope="row">Échantillonnage</th><td>Capturer dans des biomes différents</td><td>17</td></tr>
+<tr><th scope="row">Arc-en-ciel</th><td>Capturer des types principaux différents</td><td>16</td></tr>
+<tr><th scope="row">Poids lourds</th><td>Battre des sauvages niv. 40 ou plus</td><td>32</td></tr>
+<tr><th scope="row">Avis de recherche</th><td>Vaincre des barons sauvages</td><td>6</td></tr>
+<tr><th scope="row">Commande • Blé</th><td>Livrer au Commanditaire : Blé</td><td>768</td></tr>
+<tr><th scope="row">Commande • Carottes</th><td>Livrer au Commanditaire : Carottes</td><td>1 024</td></tr>
+<tr><th scope="row">Commande • Pommes de terre</th><td>Livrer au Commanditaire : Pommes de terre</td><td>1 024</td></tr>
+<tr><th scope="row">Commande • Fioles de miel</th><td>Livrer au Commanditaire : Fioles de miel</td><td>80</td></tr>
+<tr><th scope="row">Commande • Citrouilles</th><td>Livrer au Commanditaire : Citrouilles</td><td>384</td></tr>
+<tr><th scope="row">Commande • Pains</th><td>Livrer au Commanditaire : Pains</td><td>320</td></tr>
+<tr><th scope="row">Commande • Saumons cuits</th><td>Livrer au Commanditaire : Saumons cuits</td><td>128</td></tr>
+<tr><th scope="row">Commande • Éclats d’améthyste</th><td>Livrer au Commanditaire : Éclats d’améthyste</td><td>384</td></tr>
+<tr><th scope="row">Commande • Lingots de fer</th><td>Livrer au Commanditaire : Lingots de fer</td><td>192</td></tr>
+<tr><th scope="row">Commande • Lingots de cuivre</th><td>Livrer au Commanditaire : Lingots de cuivre</td><td>512</td></tr>
+<tr><th scope="row">Commande • Lapis-lazuli</th><td>Livrer au Commanditaire : Lapis-lazuli</td><td>384</td></tr>
+<tr><th scope="row">Commande • Redstone</th><td>Livrer au Commanditaire : Redstone</td><td>768</td></tr>
+<tr><th scope="row">Commande • Verre</th><td>Livrer au Commanditaire : Verre</td><td>768</td></tr>
+<tr><th scope="row">Commande • Livres</th><td>Livrer au Commanditaire : Livres</td><td>128</td></tr>
+<tr><th scope="row">Commande • Briques</th><td>Livrer au Commanditaire : Briques</td><td>384</td></tr>
+<tr><th scope="row">Commande • Laine blanche</th><td>Livrer au Commanditaire : Laine blanche</td><td>320</td></tr></tbody></table></details><details id="intermediaire"><summary>Intermédiaire · <span>90</span></summary><table><thead><tr><th scope="col">Mission</th><th scope="col">Objectif</th><th scope="col">Cible</th></tr></thead><tbody><tr><th scope="row">Les trois départs</th><td>Capturer en boucle : Feu → Eau → Plante (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Âge de fer</th><td>Capturer en boucle : Roche → Sol → Acier (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Sous la canopée</th><td>Capturer en boucle : Insecte → Vol → Normal (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Mauvais rêves</th><td>Capturer en boucle : Psy → Ténèbres → Spectre (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Herbier toxique</th><td>Capturer en boucle : Poison → Plante → Insecte (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Avis de tempête</th><td>Capturer en boucle : Eau → Électrik → Vol (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Corps et esprit</th><td>Capturer en boucle : Combat → Psy → Normal (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Source de vie</th><td>Capturer en boucle : Roche → Eau → Plante (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Retour sur terre</th><td>Capturer en boucle : Normal → Vol → Sol (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Clairière enchantée</th><td>Capturer en boucle : Plante → Fée → Eau (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">La banquise</th><td>Capturer en boucle : Eau → Glace → Roche (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Bal masqué</th><td>Capturer en boucle : Spectre → Fée → Ténèbres (4 cycles)</td><td>12</td></tr>
+<tr><th scope="row">Quart de nuit</th><td>Capturer la nuit</td><td>12</td></tr>
+<tr><th scope="row">Patrouille solaire</th><td>Vaincre des sauvages de jour</td><td>12</td></tr>
+<tr><th scope="row">Sous la surface</th><td>Capturer sous Y 50</td><td>12</td></tr>
+<tr><th scope="row">Au grand air</th><td>Capturer à Y 90 ou plus</td><td>12</td></tr>
+<tr><th scope="row">Jeu de doubles</th><td>Capturer des doubles types</td><td>12</td></tr>
+<tr><th scope="row">À l’état pur</th><td>Vaincre des sauvages mono-types</td><td>12</td></tr>
+<tr><th scope="row">La relève</th><td>Capturer au niveau 15 ou moins</td><td>12</td></tr>
+<tr><th scope="row">Les inséparables</th><td>Espèces distinctes, deux captures par espèce</td><td>8</td></tr>
+<tr><th scope="row">Arbre généalogique</th><td>Évoluer vers des espèces distinctes</td><td>6</td></tr>
+<tr><th scope="row">Double enquête</th><td>Espèces distinctes, capturer puis vaincre chaque espèce</td><td>8</td></tr>
+<tr><th scope="row">Tournoi des types</th><td>Battre des types principaux distincts</td><td>9</td></tr>
+<tr><th scope="row">Safari de combat</th><td>Vaincre dans des biomes distincts</td><td>9</td></tr>
+<tr><th scope="row">Escalier vivant</th><td>Capturer à des niveaux distincts</td><td>12</td></tr>
+<tr><th scope="row">À chacun sa taille</th><td>Battre à des niveaux adverses distincts</td><td>12</td></tr>
+<tr><th scope="row">Atlas des duos</th><td>Capturer des doubles types différents</td><td>12</td></tr>
+<tr><th scope="row">Collection pure</th><td>Capturer des espèces mono-types distinctes</td><td>12</td></tr>
+<tr><th scope="row">Bestiaire lunaire</th><td>Battre de nuit des espèces distinctes</td><td>12</td></tr>
+<tr><th scope="row">Album solaire</th><td>Capturer de jour des espèces distinctes</td><td>12</td></tr>
+<tr><th scope="row">Affinité Normal</th><td>Capturer des Pokémon de type Normal</td><td>10</td></tr>
+<tr><th scope="row">Défi Normal</th><td>Vaincre des sauvages de type Normal</td><td>16</td></tr>
+<tr><th scope="row">Affinité Feu</th><td>Capturer des Pokémon de type Feu</td><td>10</td></tr>
+<tr><th scope="row">Défi Feu</th><td>Vaincre des sauvages de type Feu</td><td>16</td></tr>
+<tr><th scope="row">Affinité Eau</th><td>Capturer des Pokémon de type Eau</td><td>10</td></tr>
+<tr><th scope="row">Défi Eau</th><td>Vaincre des sauvages de type Eau</td><td>16</td></tr>
+<tr><th scope="row">Affinité Plante</th><td>Capturer des Pokémon de type Plante</td><td>10</td></tr>
+<tr><th scope="row">Défi Plante</th><td>Vaincre des sauvages de type Plante</td><td>16</td></tr>
+<tr><th scope="row">Affinité Électrik</th><td>Capturer des Pokémon de type Électrik</td><td>10</td></tr>
+<tr><th scope="row">Défi Électrik</th><td>Vaincre des sauvages de type Électrik</td><td>16</td></tr>
+<tr><th scope="row">Affinité Insecte</th><td>Capturer des Pokémon de type Insecte</td><td>10</td></tr>
+<tr><th scope="row">Défi Insecte</th><td>Vaincre des sauvages de type Insecte</td><td>16</td></tr>
+<tr><th scope="row">Affinité Vol</th><td>Capturer des Pokémon de type Vol</td><td>10</td></tr>
+<tr><th scope="row">Défi Vol</th><td>Vaincre des sauvages de type Vol</td><td>16</td></tr>
+<tr><th scope="row">Affinité Roche</th><td>Capturer des Pokémon de type Roche</td><td>10</td></tr>
+<tr><th scope="row">Défi Roche</th><td>Vaincre des sauvages de type Roche</td><td>16</td></tr>
+<tr><th scope="row">Affinité Sol</th><td>Capturer des Pokémon de type Sol</td><td>10</td></tr>
+<tr><th scope="row">Défi Sol</th><td>Vaincre des sauvages de type Sol</td><td>16</td></tr>
+<tr><th scope="row">Affinité Poison</th><td>Capturer des Pokémon de type Poison</td><td>10</td></tr>
+<tr><th scope="row">Défi Poison</th><td>Vaincre des sauvages de type Poison</td><td>16</td></tr>
+<tr><th scope="row">Affinité Combat</th><td>Capturer des Pokémon de type Combat</td><td>6</td></tr>
+<tr><th scope="row">Défi Combat</th><td>Vaincre des sauvages de type Combat</td><td>12</td></tr>
+<tr><th scope="row">Affinité Glace</th><td>Capturer des Pokémon de type Glace</td><td>6</td></tr>
+<tr><th scope="row">Défi Glace</th><td>Vaincre des sauvages de type Glace</td><td>12</td></tr>
+<tr><th scope="row">Affinité Psy</th><td>Capturer des Pokémon de type Psy</td><td>6</td></tr>
+<tr><th scope="row">Défi Psy</th><td>Vaincre des sauvages de type Psy</td><td>12</td></tr>
+<tr><th scope="row">Affinité Ténèbres</th><td>Capturer des Pokémon de type Ténèbres</td><td>6</td></tr>
+<tr><th scope="row">Défi Ténèbres</th><td>Vaincre des sauvages de type Ténèbres</td><td>12</td></tr>
+<tr><th scope="row">Affinité Spectre</th><td>Capturer des Pokémon de type Spectre</td><td>6</td></tr>
+<tr><th scope="row">Défi Spectre</th><td>Vaincre des sauvages de type Spectre</td><td>12</td></tr>
+<tr><th scope="row">Affinité Acier</th><td>Capturer des Pokémon de type Acier</td><td>6</td></tr>
+<tr><th scope="row">Défi Acier</th><td>Vaincre des sauvages de type Acier</td><td>12</td></tr>
+<tr><th scope="row">Affinité Fée</th><td>Capturer des Pokémon de type Fée</td><td>6</td></tr>
+<tr><th scope="row">Défi Fée</th><td>Vaincre des sauvages de type Fée</td><td>12</td></tr>
+<tr><th scope="row">Affinité Dragon</th><td>Capturer des Pokémon de type Dragon</td><td>6</td></tr>
+<tr><th scope="row">Défi Dragon</th><td>Vaincre des sauvages de type Dragon</td><td>12</td></tr>
+<tr><th scope="row">Album vivant</th><td>Capturer des espèces différentes</td><td>16</td></tr>
+<tr><th scope="row">Sur tous les fronts</th><td>Vaincre des espèces sauvages différentes</td><td>24</td></tr>
+<tr><th scope="row">Métamorphose</th><td>Faire évoluer des Pokémon distincts</td><td>6</td></tr>
+<tr><th scope="row">Cartographe</th><td>Visiter des biomes différents</td><td>14</td></tr>
+<tr><th scope="row">Échantillonnage</th><td>Capturer dans des biomes différents</td><td>10</td></tr>
+<tr><th scope="row">Arc-en-ciel</th><td>Capturer des types principaux différents</td><td>12</td></tr>
+<tr><th scope="row">Poids lourds</th><td>Battre des sauvages niv. 25 ou plus</td><td>16</td></tr>
+<tr><th scope="row">Avis de recherche</th><td>Vaincre des barons sauvages</td><td>3</td></tr>
+<tr><th scope="row">Commande • Blé</th><td>Livrer au Commanditaire : Blé</td><td>288</td></tr>
+<tr><th scope="row">Commande • Carottes</th><td>Livrer au Commanditaire : Carottes</td><td>384</td></tr>
+<tr><th scope="row">Commande • Pommes de terre</th><td>Livrer au Commanditaire : Pommes de terre</td><td>384</td></tr>
+<tr><th scope="row">Commande • Fioles de miel</th><td>Livrer au Commanditaire : Fioles de miel</td><td>30</td></tr>
+<tr><th scope="row">Commande • Citrouilles</th><td>Livrer au Commanditaire : Citrouilles</td><td>144</td></tr>
+<tr><th scope="row">Commande • Pains</th><td>Livrer au Commanditaire : Pains</td><td>120</td></tr>
+<tr><th scope="row">Commande • Saumons cuits</th><td>Livrer au Commanditaire : Saumons cuits</td><td>48</td></tr>
+<tr><th scope="row">Commande • Éclats d’améthyste</th><td>Livrer au Commanditaire : Éclats d’améthyste</td><td>144</td></tr>
+<tr><th scope="row">Commande • Lingots de fer</th><td>Livrer au Commanditaire : Lingots de fer</td><td>72</td></tr>
+<tr><th scope="row">Commande • Lingots de cuivre</th><td>Livrer au Commanditaire : Lingots de cuivre</td><td>192</td></tr>
+<tr><th scope="row">Commande • Lapis-lazuli</th><td>Livrer au Commanditaire : Lapis-lazuli</td><td>144</td></tr>
+<tr><th scope="row">Commande • Redstone</th><td>Livrer au Commanditaire : Redstone</td><td>288</td></tr>
+<tr><th scope="row">Commande • Verre</th><td>Livrer au Commanditaire : Verre</td><td>288</td></tr>
+<tr><th scope="row">Commande • Livres</th><td>Livrer au Commanditaire : Livres</td><td>48</td></tr>
+<tr><th scope="row">Commande • Briques</th><td>Livrer au Commanditaire : Briques</td><td>144</td></tr>
+<tr><th scope="row">Commande • Laine blanche</th><td>Livrer au Commanditaire : Laine blanche</td><td>120</td></tr></tbody></table></details><details id="debutant"><summary>Débutant · <span>67</span></summary><table><thead><tr><th scope="col">Mission</th><th scope="col">Objectif</th><th scope="col">Cible</th></tr></thead><tbody><tr><th scope="row">Les trois départs</th><td>Capturer en boucle : Feu → Eau → Plante (2 cycles)</td><td>6</td></tr>
+<tr><th scope="row">Sous la canopée</th><td>Capturer en boucle : Insecte → Vol → Normal (2 cycles)</td><td>6</td></tr>
+<tr><th scope="row">Herbier toxique</th><td>Capturer en boucle : Poison → Plante → Insecte (2 cycles)</td><td>6</td></tr>
+<tr><th scope="row">Avis de tempête</th><td>Capturer en boucle : Eau → Électrik → Vol (2 cycles)</td><td>6</td></tr>
+<tr><th scope="row">Source de vie</th><td>Capturer en boucle : Roche → Eau → Plante (2 cycles)</td><td>6</td></tr>
+<tr><th scope="row">Retour sur terre</th><td>Capturer en boucle : Normal → Vol → Sol (2 cycles)</td><td>6</td></tr>
+<tr><th scope="row">Quart de nuit</th><td>Capturer la nuit</td><td>6</td></tr>
+<tr><th scope="row">Patrouille solaire</th><td>Vaincre des sauvages de jour</td><td>6</td></tr>
+<tr><th scope="row">Sous la surface</th><td>Capturer sous Y 50</td><td>6</td></tr>
+<tr><th scope="row">Au grand air</th><td>Capturer à Y 90 ou plus</td><td>6</td></tr>
+<tr><th scope="row">Jeu de doubles</th><td>Capturer des doubles types</td><td>6</td></tr>
+<tr><th scope="row">À l’état pur</th><td>Vaincre des sauvages mono-types</td><td>6</td></tr>
+<tr><th scope="row">La relève</th><td>Capturer au niveau 15 ou moins</td><td>6</td></tr>
+<tr><th scope="row">Les inséparables</th><td>Espèces distinctes, deux captures par espèce</td><td>4</td></tr>
+<tr><th scope="row">Arbre généalogique</th><td>Évoluer vers des espèces distinctes</td><td>3</td></tr>
+<tr><th scope="row">Double enquête</th><td>Espèces distinctes, capturer puis vaincre chaque espèce</td><td>4</td></tr>
+<tr><th scope="row">Tournoi des types</th><td>Battre des types principaux distincts</td><td>5</td></tr>
+<tr><th scope="row">Safari de combat</th><td>Vaincre dans des biomes distincts</td><td>5</td></tr>
+<tr><th scope="row">Escalier vivant</th><td>Capturer à des niveaux distincts</td><td>6</td></tr>
+<tr><th scope="row">À chacun sa taille</th><td>Battre à des niveaux adverses distincts</td><td>6</td></tr>
+<tr><th scope="row">Atlas des duos</th><td>Capturer des doubles types différents</td><td>6</td></tr>
+<tr><th scope="row">Collection pure</th><td>Capturer des espèces mono-types distinctes</td><td>6</td></tr>
+<tr><th scope="row">Bestiaire lunaire</th><td>Battre de nuit des espèces distinctes</td><td>6</td></tr>
+<tr><th scope="row">Album solaire</th><td>Capturer de jour des espèces distinctes</td><td>6</td></tr>
+<tr><th scope="row">Affinité Normal</th><td>Capturer des Pokémon de type Normal</td><td>5</td></tr>
+<tr><th scope="row">Défi Normal</th><td>Vaincre des sauvages de type Normal</td><td>8</td></tr>
+<tr><th scope="row">Affinité Feu</th><td>Capturer des Pokémon de type Feu</td><td>5</td></tr>
+<tr><th scope="row">Défi Feu</th><td>Vaincre des sauvages de type Feu</td><td>8</td></tr>
+<tr><th scope="row">Affinité Eau</th><td>Capturer des Pokémon de type Eau</td><td>5</td></tr>
+<tr><th scope="row">Défi Eau</th><td>Vaincre des sauvages de type Eau</td><td>8</td></tr>
+<tr><th scope="row">Affinité Plante</th><td>Capturer des Pokémon de type Plante</td><td>5</td></tr>
+<tr><th scope="row">Défi Plante</th><td>Vaincre des sauvages de type Plante</td><td>8</td></tr>
+<tr><th scope="row">Affinité Électrik</th><td>Capturer des Pokémon de type Électrik</td><td>5</td></tr>
+<tr><th scope="row">Défi Électrik</th><td>Vaincre des sauvages de type Électrik</td><td>8</td></tr>
+<tr><th scope="row">Affinité Insecte</th><td>Capturer des Pokémon de type Insecte</td><td>5</td></tr>
+<tr><th scope="row">Défi Insecte</th><td>Vaincre des sauvages de type Insecte</td><td>8</td></tr>
+<tr><th scope="row">Affinité Vol</th><td>Capturer des Pokémon de type Vol</td><td>5</td></tr>
+<tr><th scope="row">Défi Vol</th><td>Vaincre des sauvages de type Vol</td><td>8</td></tr>
+<tr><th scope="row">Affinité Roche</th><td>Capturer des Pokémon de type Roche</td><td>5</td></tr>
+<tr><th scope="row">Défi Roche</th><td>Vaincre des sauvages de type Roche</td><td>8</td></tr>
+<tr><th scope="row">Affinité Sol</th><td>Capturer des Pokémon de type Sol</td><td>5</td></tr>
+<tr><th scope="row">Défi Sol</th><td>Vaincre des sauvages de type Sol</td><td>8</td></tr>
+<tr><th scope="row">Affinité Poison</th><td>Capturer des Pokémon de type Poison</td><td>5</td></tr>
+<tr><th scope="row">Défi Poison</th><td>Vaincre des sauvages de type Poison</td><td>8</td></tr>
+<tr><th scope="row">Album vivant</th><td>Capturer des espèces différentes</td><td>8</td></tr>
+<tr><th scope="row">Sur tous les fronts</th><td>Vaincre des espèces sauvages différentes</td><td>12</td></tr>
+<tr><th scope="row">Métamorphose</th><td>Faire évoluer des Pokémon distincts</td><td>3</td></tr>
+<tr><th scope="row">Cartographe</th><td>Visiter des biomes différents</td><td>8</td></tr>
+<tr><th scope="row">Échantillonnage</th><td>Capturer dans des biomes différents</td><td>6</td></tr>
+<tr><th scope="row">Arc-en-ciel</th><td>Capturer des types principaux différents</td><td>7</td></tr>
+<tr><th scope="row">Poids lourds</th><td>Battre des sauvages niv. 10 ou plus</td><td>8</td></tr>
+<tr><th scope="row">Commande • Blé</th><td>Livrer au Commanditaire : Blé</td><td>96</td></tr>
+<tr><th scope="row">Commande • Carottes</th><td>Livrer au Commanditaire : Carottes</td><td>128</td></tr>
+<tr><th scope="row">Commande • Pommes de terre</th><td>Livrer au Commanditaire : Pommes de terre</td><td>128</td></tr>
+<tr><th scope="row">Commande • Fioles de miel</th><td>Livrer au Commanditaire : Fioles de miel</td><td>10</td></tr>
+<tr><th scope="row">Commande • Citrouilles</th><td>Livrer au Commanditaire : Citrouilles</td><td>48</td></tr>
+<tr><th scope="row">Commande • Pains</th><td>Livrer au Commanditaire : Pains</td><td>40</td></tr>
+<tr><th scope="row">Commande • Saumons cuits</th><td>Livrer au Commanditaire : Saumons cuits</td><td>16</td></tr>
+<tr><th scope="row">Commande • Éclats d’améthyste</th><td>Livrer au Commanditaire : Éclats d’améthyste</td><td>48</td></tr>
+<tr><th scope="row">Commande • Lingots de fer</th><td>Livrer au Commanditaire : Lingots de fer</td><td>24</td></tr>
+<tr><th scope="row">Commande • Lingots de cuivre</th><td>Livrer au Commanditaire : Lingots de cuivre</td><td>64</td></tr>
+<tr><th scope="row">Commande • Lapis-lazuli</th><td>Livrer au Commanditaire : Lapis-lazuli</td><td>48</td></tr>
+<tr><th scope="row">Commande • Redstone</th><td>Livrer au Commanditaire : Redstone</td><td>96</td></tr>
+<tr><th scope="row">Commande • Verre</th><td>Livrer au Commanditaire : Verre</td><td>96</td></tr>
+<tr><th scope="row">Commande • Livres</th><td>Livrer au Commanditaire : Livres</td><td>16</td></tr>
+<tr><th scope="row">Commande • Briques</th><td>Livrer au Commanditaire : Briques</td><td>48</td></tr>
+<tr><th scope="row">Commande • Laine blanche</th><td>Livrer au Commanditaire : Laine blanche</td><td>40</td></tr></tbody></table></details></article>
+<article id="collection" class="large"><h2>Collection de peluches</h2><p>Ouvre <code>/collection</code> ou la page 1 du menu. Place la peluche dans ton inventaire, tape <code>/collection don</code> et confirme. <strong>Le don consomme définitivement un exemplaire.</strong> Les doublons sont refusés. Les variantes géantes et Shiny comptent séparément si elles ont leur propre entrée parmi les 292 modèles.</p><table><thead><tr><th scope="col">Dons</th><th scope="col">Titre</th><th scope="col">Exclusivité</th></tr></thead><tbody><tr><th scope="row">1</th><td>Première couture</td><td>—</td></tr>
+<tr><th scope="row">10</th><td>Ami des peluches</td><td>Ourson Miel</td></tr>
+<tr><th scope="row">30</th><td>Cœur de coton</td><td>Ball Coton</td></tr>
+<tr><th scope="row">75</th><td>Artisan duveteux</td><td>Lapin Lavande</td></tr>
+<tr><th scope="row">150</th><td>Gardien des jouets</td><td>—</td></tr>
+<tr><th scope="row">225</th><td>Orfèvre de velours</td><td>Ball Royale</td></tr>
+<tr><th scope="row">292</th><td>Maître des peluches</td><td>Renard Boréal</td></tr></tbody></table><p>Choisis ton titre dans <code>/collection titres</code>. Il apparaît dans le TAB. Les titres obtenus à partir de 30 dons ajoutent une aura quand tu les portes.</p><p>Réclame chaque peluche exclusive une fois dans <code>/collection cadeaux</code> avec une place libre. Tu peux les exposer dans un cadre. Elles ne comptent pas dans les 292. Les deux apparences de Ball se débloquent automatiquement à l’atelier.</p></article>
+<article id="atelier"><h2>Atelier des Balls</h2><p>Au labo, parle à l’assistant du professeur Chen et choisis un Pokémon de ton équipe. Le changement coûte <strong>1 000 CD</strong> sans consommer de Ball.</p><table><thead><tr><th scope="col">Condition</th><th scope="col">Déblocage</th></tr></thead><tbody><tr><th scope="row">Dex national 100 %</th><td>Master Ball</td></tr>
+<tr><th scope="row">Dex Shiny 25 %</th><td>Beast Ball</td></tr>
+<tr><th scope="row">Dex Shiny 50 %</th><td>Mémoire Ball</td></tr>
+<tr><th scope="row">Dex Shiny 75 %</th><td>Aurore</td></tr>
+<tr><th scope="row">Dex Shiny 100 %</th><td>Cosmos</td></tr>
+<tr><th scope="row">10 débutantes</th><td>Sous-bois</td></tr>
+<tr><th scope="row">15 intermédiaires</th><td>Braise</td></tr>
+<tr><th scope="row">20 difficiles</th><td>Orage</td></tr>
+<tr><th scope="row">30 / 225 peluches</th><td>Coton / Royale</td></tr></tbody></table></article>
 <article id="shiny">
   <h2>Taux Shiny et Ultra Shiny</h2>
   <table>
@@ -74,26 +350,82 @@ article.large{grid-column:1/-1}h3{margin:1.35rem 0 .45rem;font-size:1.08rem;colo
   </table>
   <p>Ces taux s’appliquent à chaque tirage éligible. Un taux de 1 sur 100 laisse chaque tentative au hasard, même après 100 essais.</p>
   <p>Les raids accueillent jusqu’à quatre joueurs. Les apparitions et captures de Shiny, Ultra Shiny, légendaires et fabuleux sont annoncées en jeu et dans le salon Discord relié au chat Minecraft.</p>
-</article>
-<article id="caisses">
-  <h2>Clés de caisses</h2>
-  <p>Les coffres de butin éligibles peuvent contenir une clé. Les taux ci-dessous sont les chances de tirage de chaque clé lors de la génération du contenu d’un coffre.</p>
+<p>Deux étoiles rouges signalent les Ultra Shiny sur la minimap et dans le PC. Les Shiny, Ultra Shiny, légendaires et fabuleux sauvages sont protégés du feu et de la lave. Marshadow et Terapagos apparaissent deux fois moins souvent que dans le réglage précédent.</p></article><article id="voyages"><h2>Voyages et monde Ressource</h2><p><code>/spawn</code> rejoint la place centrale. <code>/rtp</code> reste dans la dimension actuelle. Le délai est de 5 minutes en Ressource et d’une heure ailleurs. Utilise <code>/rtp statut</code> ou <code>/rtp annuler</code>. <code>/back</code> ne permet pas de retourner en raid. Les téléportations sont bloquées en combat.</p><p>Le bouton Monde Ressource te ramène à ta dernière position. Si elle est bloquée, le serveur cherche une destination aléatoire sûre. La carte change au premier redémarrage après lundi minuit, heure de Paris. Les claims et la pose de coffres y sont désactivés.</p><p>Dans le monde principal, utilise <code>/sethome base</code>, <code>/home base</code> et <code>/home list</code>. La frontière est à ±10 000 blocs. Les explosions de TNT sont désactivées.</p></article>
+<article id="dex"><h2>Les trois Pokédex</h2><p>Dans <strong>Progression Pokédex</strong>, compare tes collections Nationale, Shiny et Ultra Shiny. Les boutons des deux premiers Dex ouvrent leurs récompenses. Les récompenses nationales sont réparties tous les 5 %. Les paliers de grade indiquent aussi les avantages débloqués. Ton grade dépend du Pokédex national.</p><p>Le compteur Ultra Shiny enregistre chaque espèce une fois. Ouvre le menu pour recenser aussi les Ultra Shiny déjà dans ton équipe et ton PC.</p></article><article id="territoires" class="large">
+  <h2>Territoires</h2>
+  <p>Tu commences avec <strong>6 chunks à protéger</strong>. Sur la carte, chaque carré représente un chunk de 16 × 16 blocs, protégé sur toute sa hauteur.</p>
+  <h3>Protéger ou libérer plusieurs chunks</h3>
+  <ol>
+    <li>Dans le monde principal, ouvre <strong>Menu → Territoires</strong>. La carte montre les 25 chunks autour de toi. Survole un carré pour lire ses coordonnées.</li>
+    <li>Clique sur des carrés libres pour les protéger ou sur tes carrés pour les libérer. Le contour doré indique ta sélection. Reclique sur une case pour la retirer.</li>
+    <li>Choisis <strong>Claim</strong> ou <strong>Unclaim</strong>, vérifie le nouveau solde, puis confirme. Unclaim rend immédiatement le crédit. Les terrains occupés et les zones protégées, comme le spawn, sont bloqués.</li>
+  </ol>
+  <p><code>/claim</code> protège le chunk où tu te tiens et <code>/unclaim</code> le libère s’il t’appartient. Gère séparément les droits de construction, de stockage et d’interaction de chaque invité.</p>
+  <h3>Gagner des chunks</h3>
+  <p>Chaque grade du Pokédex <strong>national</strong> ajoute 2 chunks. Le quota dépend de ta progression nationale.</p>
   <table>
-    <thead><tr><th scope="col">Clé</th><th scope="col">Chance par tirage</th></tr></thead>
+    <thead><tr><th scope="col">Grade</th><th scope="col">Pokédex national</th><th scope="col">Quota</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Peluche</th><td>1 sur 256</td></tr>
-      <tr><th scope="row">Shiny</th><td>1 sur 576</td></tr>
-      <tr><th scope="row">Légendaire</th><td>1 sur 832</td></tr>
-      <tr><th scope="row">Légendaire Shiny</th><td>1 sur 1 216</td></tr>
-      <tr><th scope="row">Ultra Shiny</th><td>1 sur 1 792</td></tr>
+      <tr><th scope="row">Dresseur</th><td>Départ</td><td>6 chunks</td></tr>
+      <tr><th scope="row">Confirmé</th><td>15 %</td><td>8 chunks</td></tr>
+      <tr><th scope="row">Expert</th><td>30 %</td><td>10 chunks</td></tr>
+      <tr><th scope="row">Vétéran</th><td>50 %</td><td>12 chunks</td></tr>
+      <tr><th scope="row">Élite</th><td>70 %</td><td>14 chunks</td></tr>
+      <tr><th scope="row">Maître</th><td>90 %</td><td>16 chunks</td></tr>
+      <tr><th scope="row">Légende</th><td>100 %</td><td>18 chunks</td></tr>
     </tbody>
   </table>
-  <p>Tu peux aussi gagner des clés avec les missions et les récompenses du Pokédex. Les caisses se trouvent au spawn. Utilise la clé de la caisse correspondante pour l’ouvrir.</p>
-</article>
-</main><p id="empty" hidden>Aucun résultat. Essaie un autre mot ou une commande.</p><footer><a href="#">Retour en haut ↑</a></footer>
-<script>
+</article><article id="excavation"><h2>Excavation automatique</h2>
+<p>En survie dans le monde principal, confie un chantier à 1 à 3 Pokémon <strong>Roche, Sol ou Acier</strong> de ton équipe. Par exemple, Minotaupe peut extraire la pierre et les minerais pendant que tu construis à proximité.</p>
+<ol>
+<li>Vise un bloc à moins de 6 blocs et tape <code>/excavation pos1</code>. Vise ensuite le coin opposé, à l’autre hauteur, et tape <code>/excavation pos2</code>. Les deux blocs font partie de la sélection.</li>
+<li>Le stockage est facultatif. Vise un coffre, un tonneau ou un conteneur compatible déjà ouvert et tape <code>/excavation coffre</code>. Sans stockage, les ressources tombent au sol.</li>
+<li>Ouvre <code>/excavation</code>, choisis tes Pokémon en forme et clique sur <strong>Lancer l’excavation</strong>. Tu peux aussi définir les coins et le coffre dans ce menu en visant le bloc avant de l’ouvrir.</li>
+</ol>
+<p><strong>Exemple pour 50 × 50 au sol et 6 de haut.</strong> Choisis les coins X 200, Y 70, Z 200 et X 249, Y 65, Z 249. Cela représente 15 000 positions. La limite est de 64 blocs par côté, 32 en hauteur et 65 536 positions au total.</p>
+<p><strong>Vérifie la zone avant de lancer.</strong> Le premier coin apparaît en vert et le second en violet. Le contour bleu clair délimite les blocs sélectionnés, même derrière les murs. Un contour rouge indique que la zone dépasse les limites de taille. Le menu affiche la largeur, la hauteur, la profondeur et le volume de la sélection.</p>
+<p>Toi seul vois cet aperçu. Il disparaît après 2 minutes ou au lancement du chantier. Rouvre <code>/excavation</code> pour le revoir ou choisis « Effacer la sélection » pour le retirer.</p><p><strong>Un plafond trop haut ?</strong> Le Pokémon privilégie les blocs les plus proches de lui. Si un bloc reste hors de portée, il le mine à distance, même au-dessus de sa tête. Un obstacle ne met plus fin au chantier. La taille et le niveau du Pokémon ainsi que la dureté du bloc déterminent la durée de la frappe.</p><p>Il extrait notamment la roche, la terre et les minerais classiques. Il peut aussi extraire le sable et le gravier et supprimer les sources d’eau et de lave. Il ignore les conteneurs, les machines et les blocs hors de sa liste. Les blocs de construction en pierre naturelle peuvent être extraits. Vérifie les coins avant de lancer.</p>
+<p>Rouvre le menu pour suivre la progression ou arrêter le chantier. <code>/excavation statut</code> affiche la progression. <code>/excavation stop</code> arrête le travail. Si le coffre est plein, libère de la place dans les 5 minutes pour une reprise automatique.</p>
+<p>Travaille hors du spawn et du palais, sur tes propres claims ou en terrain libre. Reste à 96 blocs maximum des deux coins et du coffre, avec la zone chargée. Une déconnexion, un combat, un changement de dimension, un rappel ou le retrait du coffre arrêtent le chantier. Les ressources déjà déposées restent dans le coffre.</p>
+</article><article id="echanges"><h2>Échanges et GTS</h2><p>Dans <code>/gts</code>, choisis un objet ou un Pokémon, saisis ton prix en CD puis confirme. Si le Pokémon a changé depuis la sélection, rouvre la vente et sélectionne-le à nouveau.</p><p>Un échange surprise par jour avec <code>/miracle</code>. Au labo, le professeur Chen échange cinq Shiny contre un Shiny aléatoire ou cinq Ultra Shiny contre un Ultra Shiny aléatoire.</p></article>
+<article id="concours"><h2>Palais des concours</h2><p>Suis le chemin du spawn jusqu’au palais. Choisis ton Pokémon, compose son look et prépare-toi pour la danse. Le jury garde ses préférences secrètes. Tu peux aussi assister au spectacle depuis les gradins.</p></article>
+</main><p id="empty" hidden>Aucun résultat. Essaie un autre mot.</p><footer><a href="#">Retour en haut ↑</a></footer><script>
 const input=document.querySelector('#q'),cards=[...document.querySelectorAll('article')],norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 for(const c of cards){const h=c.querySelector('h2'),a=document.createElement('a');a.textContent=h.textContent;a.href='#'+c.id;h.replaceChildren(a)}
-input.hidden=false;function filter(){for(const c of cards)c.hidden=!norm(c.textContent).includes(norm(input.value.trim()));document.querySelector('#empty').hidden=cards.some(c=>!c.hidden)}
-input.oninput=filter;document.querySelectorAll('nav a[href^="#"]').forEach(a=>a.onclick=()=>{input.value='';filter()});
+
+input.hidden=false
+const groups=[...document.querySelectorAll('details')]
+function filter(){
+ const q=norm(input.value.trim())
+ for(const c of cards)c.hidden=!norm(c.textContent).includes(q)
+ let total=0
+ for(const g of groups){
+ const all=norm(g.querySelector('summary').firstChild.textContent).includes(q)
+ let count=0
+ for(const r of g.querySelectorAll('tbody tr')){
+ r.hidden=!(all||norm(r.textContent).includes(q))
+ if(!r.hidden)count++
+ }
+ g.querySelector('span').textContent=count
+ g.hidden=!count
+ g.open=!!q&&!!count
+ total+=count
+ }
+ const catalog=document.getElementById('catalogue')
+ if(total)catalog.hidden=false
+ if(!catalog.hidden&&!total)for(const g of groups){g.hidden=false;for(const r of g.querySelectorAll('tbody tr'))r.hidden=false;g.querySelector('span').textContent=g.querySelectorAll('tbody tr').length}
+ document.querySelector('#empty').hidden=cards.some(c=>!c.hidden)
+}
+input.oninput=filter
+function navigate(hash){
+ input.value=''
+ filter()
+ const g=document.getElementById(hash.slice(1))
+ if(g?.tagName==='DETAILS')g.open=true
+ if(g)g.scrollIntoView()
+}
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.onclick=()=>navigate(a.hash))
+window.onhashchange=()=>navigate(location.hash)
+document.querySelector('.lang').href+=location.hash
+if(location.hash)navigate(location.hash)
 </script></html>
